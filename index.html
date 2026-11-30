@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bṛhadāraṇyaka Upaniṣad — Kaṇḍikā by Kaṇḍikā</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Bṛhadāraṇyaka Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ असतो मा सद्गमय ॥</div>
+
+<h1>बृहदारण्यकोपनिषद्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Bṛhadāraṇyaka Upaniṣad — Kaṇḍikā by Kaṇḍikā</span><span class="bl-mr lang-mr">बृहदारण्यक उपनिषद — कण्डिकानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The largest and oldest of the Upaniṣads — the great forest teaching (bṛhad āraṇyaka) that closes the Śatapatha Brāhmaṇa of the Śukla Yajurveda — is presented here complete: all 435 kaṇḍikās in six adhyāyas and forty-one brāhmaṇas, in the Kāṇva recension. It opens with the aśvamedha horse whose body is the cosmos and the creation accounts that end in aham brahmāsmi, &#x27;I am Brahman&#x27; (1.4.10); a king of Kāśī then teaches a proud Brāhmaṇa the Self known in deep sleep, and the two forms of Brahman are proclaimed with the first neti neti — &#x27;not this, not this&#x27;. At Janaka&#x27;s court Yājñavalkya faces down the assembled theologians — Aśvala, Ārtabhāga, Bhujyu, Uṣasta, Kahola, Gārgī twice, and finally Śākalya — before expounding the Inner Controller and the Imperishable; to the king he then teaches the light of man, the three states, and the passage of death and rebirth. Twice he takes leave of Maitreyī with the doctrine that all is dear for the sake of the Self, sealed the second time by the lump of salt dissolved in water. The khila chapters gather the great meditations — pūrṇam adaḥ, the three Da&#x27;s thundered to gods, men and demons, the Gāyatrī — and the doctrines of the five fires and the two paths after death, the rites for greatness and for learned children, and, three times over, the vaṃśa, the line of teachers who carried the teaching down from Brahman itself. A slow, kaṇḍikā-by-kaṇḍikā deep dive: Devanagari and IAST, sandhi-vigraha, anvaya, Śaṅkara&#x27;s bhāṣya in full, word-by-word study, English and Marathi translations and spiritual meaning. Kaṇḍikās are cited as adhyāya.brāhmaṇa.kaṇḍikā, in files numbered 1–435 in sequence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व उपनिषदांमध्ये सर्वात मोठे आणि सर्वात प्राचीन असे हे उपनिषद — शुक्ल यजुर्वेदाच्या शतपथ ब्राह्मणाचा समारोप करणारे महान आरण्यक-शिक्षण (बृहद् आरण्यक) — येथे संपूर्ण सादर केले आहे: काण्व पाठातील सहा अध्याय आणि एक्केचाळीस ब्राह्मणांमधील सर्व 435 कण्डिका. त्याची सुरुवात अश्वमेधाच्या अश्वाने होते, ज्याचे शरीर म्हणजे विश्वच, आणि ज्या सृष्टिवर्णनांचा शेवट अहम् ब्रह्मास्मि — ‘मी ब्रह्म आहे’ (1.4.10) — यात होतो; त्यानंतर काशीचा राजा एका अहंकारी ब्राह्मणाला गाढनिद्रेत ज्ञात होणारा आत्मा शिकवतो, आणि ब्रह्माच्या दोन रूपांची घोषणा पहिल्या नेति नेति — ‘हे नव्हे, हे नव्हे’ — सह केली जाते. जनकाच्या दरबारात याज्ञवल्क्य जमलेल्या ब्रह्मवाद्यांना — अश्वल, आर्तभाग, भुज्यू, उषस्त, कहोल, दोनदा गार्गी आणि अखेरीस शाकल्य — निरुत्तर करतो, आणि मग अन्तर्यामीचे व अक्षराचे विवेचन करतो; त्यानंतर तो राजाला मनुष्याचा प्रकाश, तीन अवस्था आणि मृत्यू व पुनर्जन्म यांचे संक्रमण शिकवतो. दोनदा तो मैत्रेयीचा निरोप घेतो — सर्व काही आत्म्यासाठीच प्रिय असते या सिद्धांतासह — आणि दुसऱ्या वेळी पाण्यात विरघळलेल्या मिठाच्या खड्याने त्यावर शिक्कामोर्तब होते. खिल अध्यायांत महान उपासना एकत्र येतात — पूर्णम् अदः, देव, मनुष्य आणि दानव यांना गर्जनेने दिलेले तीन ‘द’, गायत्री — तसेच पाच अग्नींचा व मृत्यूनंतरच्या दोन मार्गांचा सिद्धांत, महत्त्वासाठी व विद्वान संततीसाठीचे विधी, आणि तीनदा वंश, म्हणजे ब्रह्मापासूनच हे ज्ञान खालीपर्यंत आणणाऱ्या गुरूंची परंपरा. एक हळुवार, कण्डिका-दर-कण्डिका सखोल अभ्यास: देवनागरी आणि IAST, संधिविग्रह, अन्वय, शंकरांचे संपूर्ण भाष्य, शब्दशः अभ्यास, इंग्रजी आणि मराठी अनुवाद आणि आध्यात्मिक अर्थ. कण्डिकांचा निर्देश अध्याय.ब्राह्मण.कण्डिका या पद्धतीने केला आहे, आणि फायली क्रमाने 1–435 अशा क्रमांकित आहेत.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।<br>पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥<br>ॐ शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate |<br>pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate ||<br>oṃ śāntiḥ śāntiḥ śāntiḥ ||</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>That is whole, this is whole; from the Whole the whole arises. Take the whole from the Whole, and the Whole alone remains. Oṃ — peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते पूर्ण आहे, हे पूर्ण आहे; पूर्णातून पूर्ण उदयास येते. पूर्णातून पूर्ण काढून घेतले तरी पूर्णच शिल्लक राहते. ॐ — शांती, शांती, शांती.</p></div></div>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Bṛhadāraṇyaka sits in the Śukla Yajurveda and the Śatapatha Brāhmaṇa, its three kāṇḍas — Madhu, Yājñavalkya and Khila — its teachers and debates, the proclamation of neti neti and aham brahmāsmi, the doctrine that all is dear for the sake of the Self, the honey-teaching of mutual indwelling, the five fires and the two paths, the sources of this edition, and its commentaries, headed by Śaṅkara&#x27;s bhāṣya, the oldest that survives.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: बृहदारण्यक शुक्ल यजुर्वेदात व शतपथ ब्राह्मणात कुठे बसते, त्याची तीन काण्डे — मधु, याज्ञवल्क्य आणि खिल — त्यातील गुरू आणि वादविवाद, नेति नेतिचा व अहम् ब्रह्मास्मिचा उद्घोष, सर्व काही आत्म्यासाठीच प्रिय असल्याचा सिद्धांत, परस्पर अंतर्वासाचा मधु-उपदेश, पाच अग्नी आणि दोन मार्ग, या आवृत्तीचे स्रोत, आणि तिच्या टीका — त्यांत अग्रस्थानी शंकरांचे भाष्य, टिकून राहिलेल्यांपैकी सर्वात प्राचीन.</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">6 sections and 435 pages, one for each kaṇḍikā. The longest section is Adhyāya 3 (92 pages).</span><span class="bl-mr lang-mr">6 विभाग आणि 435 पाने. सर्वांत मोठा विभाग: अध्याय 3 (92 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="adhyaya-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27;</span><span class="bl-mr lang-mr">अध्याय 1 — अश्व, मृत्यू आणि जगाचा जन्म: 'मी ब्रह्म आहे'</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The six adhyāyas</span><span class="bl-mr lang-mr">सहा अध्याय</span></h2>
+
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27;</span><span class="bl-mr lang-mr">अध्याय 1 — अश्व, मृत्यू आणि जगाचा जन्म: 'मी ब्रह्म आहे'</span></h3>
+  <div class="deva">प्रथमोऽध्यायः</div>
+  <p class="meta">The Upaniṣad opens inside the sacrifice: the horse of the aśvamedha read as the cosmos, the world born from Death and from the Self, until the Self knows itself — &#x27;I am Brahman&#x27; · Units 1.1.1–1.6.3 &middot; Kaṇḍikās 1.1.1–1.6.3 &middot; 80 kaṇḍikās</p>
+  <div class="ovibar" title="80 pages"><i style="width:87%"></i></div>
+  <p><span class="lang-en">The first adhyāya states the Madhu-kāṇḍa&#x27;s teaching in the idiom of the Brāhmaṇas: the horse sacrifice read as the universe, creation told twice — from Death who hungers and offers himself, and from the Self who, alone and afraid, divides to become all beings and then knows &#x27;I am Brahman&#x27;. Around these tellings stand the prāṇa&#x27;s victory over evil in the chant, the seven foods by which the Father feeds gods, men and beasts, the three worlds won by son, rite and knowledge, and the closing reduction of everything to name, form and action resting on the Self.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पहिला अध्याय मधुकाण्डाचे शिक्षण ब्राह्मणांच्या भाषेत मांडतो: अश्वमेध विश्व म्हणून वाचला जातो, सृष्टी दोनदा सांगितली जाते — क्षुधित होऊन स्वतःचे अर्पण करणाऱ्या मृत्यूपासून, आणि एकटा व भ्यालेला आत्मा जो सर्व प्राणी बनण्यासाठी विभागतो आणि मग &#x27;मी ब्रह्म आहे&#x27; असे जाणतो. या कथांच्या भोवती उभे आहेत: उद्गीथात पापावर प्राणाचा विजय, ज्या सात अन्नांनी पिता देव, मनुष्य आणि पशू यांना पोसतो ती अन्ने, पुत्र, विधी आणि ज्ञान यांनी जिंकले जाणारे तीन लोक, आणि सर्व काही नाम, रूप व कर्म यांत आणून आत्म्यावर ठेवणारा शेवटचा संक्षेप.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-02/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 2 — Conditioned Brahman Refuted, the Self Declared: Neti Neti and the Honey-Doctrine</span><span class="bl-mr lang-mr">अध्याय 2 — सोपाधिक ब्रह्माचे खंडन, आत्म्याची घोषणा: नेति नेति आणि मधुविद्या</span></h3>
+  <div class="deva">द्वितीयोऽध्यायः</div>
+  <p class="meta">The Madhu-kāṇḍa completed: a king refutes conditioned Brahman, the two forms yield neti neti, Maitreyī asks for immortality, and the honey-doctrine finds the one Self in all beings · Units 2.1.1–2.6.3 &middot; Kaṇḍikās 2.1.1–2.6.3 &middot; 66 kaṇḍikās</p>
+  <div class="ovibar" title="66 pages"><i style="width:72%"></i></div>
+  <p><span class="lang-en">Adhyāya 2 argues in two directions at once. Negatively, it strips away every Brahman that is somewhere and for something — Gārgya&#x27;s twelve candidates, then the gross and subtle forms themselves — until only neti neti, &#x27;not this, not this&#x27;, does not falsify the Self. Positively, it locates the Self as the one thing loved for its own sake, for whose sake husband, wife, wealth, gods and Vedas are dear, and then finds that same Self everywhere: in the Madhu-vidyā every being is honey to every other. Deep sleep is the chapter&#x27;s standing evidence — nightly, everyone rests in the Self and does not know it — and the vaṃśa closes the arc by transmitting what has been realised.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्याय 2 एकाच वेळी दोन दिशांनी युक्तिवाद करतो. नकारात्मक बाजूने, तो कुठेतरी आणि कशासाठीतरी असलेले प्रत्येक ब्रह्म काढून टाकतो — गार्ग्याचे बारा उमेदवार, मग स्थूल आणि सूक्ष्म रूपे स्वतःच — शेवटी केवळ नेति नेति, &#x27;हे नाही, हे नाही&#x27;, हेच आत्म्याचे खोटेपण करत नाही. सकारात्मक बाजूने, तो आत्म्याला स्वतःसाठी प्रिय असलेली एकमेव गोष्ट म्हणून स्थान देतो, ज्याच्यासाठी पती, पत्नी, संपत्ती, देव आणि वेद प्रिय आहेत, आणि मग तोच आत्मा सर्वत्र शोधतो: मधुविद्येत प्रत्येक प्राणी दुसऱ्या प्रत्येकासाठी मधु आहे. गाढ झोप हा या अध्यायाचा स्थायी पुरावा आहे — दररोज रात्री प्रत्येकजण आत्म्यामध्ये विश्रांत होतो आणि त्याला ते कळत नाही — आणि जे साक्षात्कारले गेले ते पुढे देऊन वंश या कमानीचा समारोप करतो.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-03/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 3 — The Great Debate: Yājñavalkya at Janaka&#x27;s Court</span><span class="bl-mr lang-mr">अध्याय 3 — महान वादविवाद: जनकाच्या दरबारात याज्ञवल्क्य</span></h3>
+  <div class="deva">तृतीयोऽध्यायः</div>
+  <p class="meta">At Janaka&#x27;s sacrifice the assembled theologians question Yājñavalkya one by one — Aśvala, Ārtabhāga, Gārgī, Uddālaka, Śākalya — and the teaching is defended until only the Imperishable stands · Units 3.1.1–3.9.28 &middot; Kaṇḍikās 3.1.1–3.9.28 &middot; 92 kaṇḍikās</p>
+  <div class="ovibar" title="92 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">Adhyāya 3 is the Upaniṣad&#x27;s great debate: at Janaka&#x27;s bahudakṣiṇa sacrifice, Yājñavalkya claims the prize cows and then withstands the whole court. Each questioner tests one account of the human — release from death, the grasping senses, the fate of the dead, the seer behind seeing — and each is led to the Self: as the Inner Controller dwelling unknown in all things, as the Imperishable by whose command sun and moon hold their courses, and finally, against Śākalya&#x27;s counting of the gods down to one, as that which can only be said by neti neti. The chapter is the Madhu-kāṇḍa&#x27;s teaching proved in public, at the price of the loser&#x27;s head.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्याय 3 हा उपनिषदाचा महान वाद आहे: जनकाच्या बहुदक्षिणा यज्ञात याज्ञवल्क्य बक्षिसाच्या गाईंचा दावा करतो आणि मग संपूर्ण दरबाराचा सामना करतो. प्रत्येक प्रश्नकर्ता मनुष्याचे एक मत तपासतो — मृत्यूपासून मुक्ती, ग्रासक इंद्रिये, मृतांचे भाग्य, पाहण्यामागचा द्रष्टा — आणि प्रत्येकाला आत्म्याकडे नेले जाते: सर्व गोष्टींत अज्ञात राहणारा अन्तर्यामी म्हणून, ज्याच्या आज्ञेने सूर्य आणि चंद्र आपल्या मार्गावर राहतात ते अक्षर म्हणून, आणि शेवटी, शाकल्याच्या देवांना मोजून एकापर्यंत आणण्याविरुद्ध, जे केवळ नेति नेतीनेच सांगता येते असे म्हणून. हा अध्याय म्हणजे हरणाऱ्याच्या शिराच्या किमतीने, जाहीरपणे सिद्ध केलेले मधुकाण्डाचे शिक्षण.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-04/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 4 — The Light of Man: The Three States, and Maitreyī Again</span><span class="bl-mr lang-mr">अध्याय 4 — मानवाचा प्रकाश: तीन अवस्था आणि पुन्हा मैत्रेयी</span></h3>
+  <div class="deva">चतुर्थोऽध्यायः</div>
+  <p class="meta">Janaka&#x27;s six teachers completed, the king is taught the light of man and the three states in private; then the Self&#x27;s departure, the chain of desire, and Maitreyī a second time · Units 4.1.1–4.6.3 &middot; Kaṇḍikās 4.1.1–4.6.3 &middot; 92 kaṇḍikās</p>
+  <div class="ovibar" title="92 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">Adhyāya 4 is the Upaniṣad&#x27;s deepest sustained teaching. The six partial Brahmans of Janaka&#x27;s teachers are completed into the one Self; the king&#x27;s question — what is a man&#x27;s light? — opens the classical analysis of waking, dream and dreamless sleep, in which the Self is shown creating its dream-world from its own light and resting, in deep sleep, beyond all duality. The fourth brāhmaṇa follows that Self through death by the images of the caterpillar and the goldsmith, lays bare desire as the root of karma, and proclaims the birthless, fearless Self in the chapter&#x27;s great verses. A second telling of the Maitreyī dialogue, with the lump of salt dissolved in water, and a vaṃśa close the adhyāya.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्याय 4 हे उपनिषदातील सर्वांत खोल सलग शिक्षण आहे. जनकाच्या गुरूंची सहा अर्धवट ब्रह्मे एका आत्म्यामध्ये पूर्ण केली जातात; राजाचा प्रश्न — माणसाचा प्रकाश काय आहे? — जागृती, स्वप्न आणि स्वप्नरहित झोप यांचे शास्त्रीय विश्लेषण उघडतो, ज्यात आत्मा स्वतःच्या प्रकाशातून आपले स्वप्नजग निर्माण करताना आणि गाढ झोपेत सर्व द्वैताच्या पलीकडे विश्रांत होताना दाखवला जातो. चौथे ब्राह्मण त्या आत्म्याच्या मागे मृत्यूतून अळी आणि सोनार या प्रतिमांनी जाते, इच्छा हे कर्माचे मूळ असल्याचे उघड करते आणि या अध्यायातील महान श्लोकांमध्ये अजन्मा, निर्भय आत्म्याची घोषणा करते. पाण्यात विरघळलेल्या मिठाच्या खड्यासह मैत्रेयी संवादाचे दुसरे कथन आणि वंश यांनी अध्यायाचा समारोप होतो.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-05/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 5 — The Khila Meditations: Fullness, the Three Da&#x27;s, and the Gāyatrī</span><span class="bl-mr lang-mr">अध्याय 5 — खिल ध्यानसाधना: पूर्णता, तीन 'द' आणि गायत्री</span></h3>
+  <div class="deva">पञ्चमोऽध्यायः</div>
+  <p class="meta">The Khila-kāṇḍa opens with pūrṇam adaḥ: fifteen short meditations — the three Da&#x27;s, the heart, Satya, speech as a cow, the path after death, and the Gāyatrī · Units 5.1.1–5.15.1 &middot; Kaṇḍikās 5.1.1–5.15.1 &middot; 30 kaṇḍikās</p>
+  <div class="ovibar" title="30 pages"><i style="width:33%"></i></div>
+  <p><span class="lang-en">Adhyāya 5 is the Upaniṣad&#x27;s garland of meditations. It begins with the pūrṇa mantra that serves as the whole text&#x27;s peace-chant, tells how gods, men and asuras each heard their own virtue in Prajāpati&#x27;s single syllable Da, and then reads Brahman in the heart, in Satya, in lightning, in speech the cow and the digestive fire. A short sequence follows the soul&#x27;s path after death and weighs food against the vital force, before the chapter rises into its longest meditation, the four feet of the Gāyatrī, and closes with the prayer that the golden vessel hiding Truth&#x27;s face be lifted — the mantras shared with the Īśāvāsya.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्याय 5 ही उपनिषदाची उपासनांची माला आहे. तो संपूर्ण ग्रंथाचा शांतिमंत्र म्हणून काम करणाऱ्या पूर्ण मंत्राने सुरू होतो, देव, मनुष्य आणि असुर यांनी प्रजापतीच्या एकाच द या अक्षरात स्वतःचा गुण कसा ऐकला ते सांगतो, आणि मग हृदयात, सत्यात, विद्युतेत, गाय असलेल्या वाणीत आणि जठराग्नीत ब्रह्म वाचतो. एक लहानसा क्रम मृत्यूनंतरच्या आत्म्याच्या मार्गामागे जातो आणि अन्नाचे प्राणाशी वजन करतो, मग अध्याय त्याच्या सर्वांत दीर्घ ध्यानात, गायत्रीच्या चार पादांमध्ये, चढतो आणि सत्याचे मुख लपवणारे सोनेरी पात्र उचलले जावे या प्रार्थनेने संपतो — ईशावास्यासोबत सामायिक असलेले मंत्र.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-06/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 6 — The Five Fires, the Rites of Birth, and the Final Lineage</span><span class="bl-mr lang-mr">अध्याय 6 — पंचाग्नी, जन्मसंस्कार आणि अंतिम गुरुपरंपरा</span></h3>
+  <div class="deva">षष्ठोऽध्यायः</div>
+  <p class="meta">Prāṇa proved supreme, Śvetaketu answered by the doctrine of the five fires and the two paths; then the rites of birth, and the final line of teachers · Units 6.1.1–6.5.4 &middot; Kaṇḍikās 6.1.1–6.5.4 &middot; 75 kaṇḍikās</p>
+  <div class="ovibar" title="75 pages"><i style="width:82%"></i></div>
+  <p><span class="lang-en">Adhyāya 6 brings the Upaniṣad home to life and succession. The organs&#x27; fable establishes prāṇa as oldest and greatest; the humbling of Śvetaketu draws from Pravāhaṇa the pañcāgni-vidyā — heaven, cloud, earth, man and woman as five fires through whose oblations a person is born — and the doctrine of the two paths, of the gods and of the fathers, that governs death and return. The mantha and putramantha brāhmaṇas then give the rites for greatness and for learned children, ending with the secret name whispered to the newborn; and the closing vaṃśa traces the entire teaching, name by name, back to Brahman — the Upaniṣad&#x27;s signature ending, here made final.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्याय 6 उपनिषदाला जीवन आणि परंपरा यांच्याकडे घरी आणतो. इंद्रियांची बोधकथा प्राणाला ज्येष्ठ आणि श्रेष्ठ म्हणून प्रस्थापित करते; श्वेतकेतूच्या नम्रतेतून प्रवाहणाकडून पंचाग्निविद्या मिळते — द्युलोक, मेघ, पृथ्वी, पुरुष आणि स्त्री हे पाच अग्नी ज्यांच्या आहुतींमधून माणूस जन्माला येतो — आणि मृत्यू व परतणे यांचे शासन करणारा दोन मार्गांचा, देवांचा आणि पितरांचा, सिद्धांत. मन्थ आणि पुत्रमन्थ ब्राह्मणे मग महत्त्वासाठी आणि विद्वान मुलांसाठी विधी देतात, नवजाताच्या कानात कुजबुजलेल्या गुप्त नावाने समारोप करतात; आणि शेवटचा वंश संपूर्ण शिक्षण नावानिशी ब्रह्मापर्यंत मागे शोधतो — उपनिषदाचा खास शेवट, येथे अंतिम केलेला.</span></p>
+</a>
+
+<div class="jayjay end deva">॥ असतो मा सद्गमय ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bṛhadāraṇyaka Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">बृहदारण्यक उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brihadaranyaka-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

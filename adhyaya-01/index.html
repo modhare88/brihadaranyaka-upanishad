@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27; — Bṛhadāraṇyaka Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Bṛhadāraṇyaka Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ असतो मा सद्गमय ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Bṛhadāraṇyaka</span><span class="bl-mr lang-mr">बृहदारण्यक</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27;</span><span class="bl-mr lang-mr">अध्याय 1 — अश्व, मृत्यू आणि जगाचा जन्म: 'मी ब्रह्म आहे'</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27;</span><span class="bl-mr lang-mr">अध्याय 1 — अश्व, मृत्यू आणि जगाचा जन्म: 'मी ब्रह्म आहे'</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः</div>
+<p class="meta">The Upaniṣad opens inside the sacrifice: the horse of the aśvamedha read as the cosmos, the world born from Death and from the Self, until the Self knows itself — &#x27;I am Brahman&#x27; · Units 1.1.1–1.6.3 &middot; 80 kaṇḍikās</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Bṛhadāraṇyaka begins where its parent text, the Śatapatha Brāhmaṇa, is most at home: at the horse sacrifice. But the aśvamedha of the first two kaṇḍikās is already philosophy in liturgical dress. The horse&#x27;s head is the dawn, its eye the sun, its breath the wind, its open mouth the Vaiśvānara fire; its body is the year, its limbs the seasons, its joints the days and nights. To &#x27;know&#x27; the sacrifice so is to know the sacrificer himself as the world — the first of the chapter&#x27;s equations between the rite, the cosmos and the person, and the seed of everything the Upaniṣad will later argue in dialogue.</p><p>The second brāhmaṇa then tells how there came to be a horse to sacrifice. &#x27;There was nothing whatsoever here in the beginning; it was covered only by Death, or Hunger, for hunger is death.&#x27; Death desires a body, worships, and produces water, earth and the year; Death himself becomes the horse, and the year that is his body is offered up after a year — the aśvamedha explained as Death&#x27;s self-offering. The third brāhmaṇa turns to the contest of gods and asuras for the chant (udgītha): each sense in turn is corrupted by evil except the chief prāṇa, the breath in the mouth, which the asuras cannot pierce — and which therefore becomes the one through whom the gods prevail. It closes with the prayer the tradition never forgot: &#x27;From the unreal lead me to the real, from darkness lead me to light, from death lead me to immortality&#x27; (asato mā sad gamaya, 1.3.28).</p><p>The fourth brāhmaṇa is the chapter&#x27;s summit: creation retold from within. In the beginning this world was the Self alone, in human form; looking round, it saw nothing but itself and said first, &#x27;I am I&#x27; — whence the name &#x27;I&#x27;, and whence every person&#x27;s answering to a name. It feared, and so fear belongs to a second thing; it desired a companion, and divided itself into husband and wife, from whom mankind and, through the female&#x27;s transformations, all the pairs of creatures were born. Then comes the sentence on which the whole Upaniṣad turns: &#x27;This Self was indeed Brahman in the beginning. It knew itself only as: I am Brahman (aham brahmāsmi). Therefore it became all&#x27; (1.4.10). The same brāhmaṇa derives the four orders of society, sets dharma above even the ruling power as the truth of truth, and declares the Self dearer than son, wealth or anything else (1.4.8).</p><p>The last two brāhmaṇas work the teaching down into sustenance and structure. The fifth expounds the seven foods (saptānna) the Father produced by meditation and rites — one common to all eaters, two for the gods, one for the animals, three the Father kept for himself: mind, speech and breath — and stages the organs&#x27; contest, in which speech and mind each leave the body for a year and are found dispensable, while the body&#x27;s very life totters when prāṇa prepares to depart. It also fixes the three worlds and their winning: the world of men by a son, of the ancestors by rites, of the gods by knowledge (1.5.16). The sixth reduces the whole to a triad — name, form and action (nāma, rūpa, karma) — with speech, mind and body as their sources, and closes the chapter by gathering the triad back into the Self that bears it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बृहदारण्यकाची सुरुवात तिथून होते जिथे त्याचा मूळ ग्रंथ, शतपथ ब्राह्मण, सर्वांत स्वस्थ आहे: अश्वमेध यज्ञापासून. पण पहिल्या दोन कण्डिकांमधील अश्वमेध हा आधीच विधिवेषातील तत्त्वज्ञान आहे. घोड्याचे शीर म्हणजे उषा, त्याचा डोळा म्हणजे सूर्य, त्याचा श्वास म्हणजे वायू, त्याचे उघडे मुख म्हणजे वैश्वानर अग्नी; त्याचे शरीर म्हणजे वर्ष, त्याची अंगे म्हणजे ऋतू, त्याचे सांधे म्हणजे दिवस आणि रात्री. यज्ञाला असे &#x27;जाणणे&#x27; म्हणजे यजमानाला स्वतःलाच जग म्हणून जाणणे — विधी, विश्व आणि पुरुष यांच्यातील या अध्यायातील समीकरणांपैकी पहिले, आणि उपनिषद पुढे संवादात जे काही मांडणार आहे त्याचे बीज.</p><p>मग दुसरे ब्राह्मण सांगते की यज्ञासाठी घोडा कसा अस्तित्वात आला. &#x27;आरंभी येथे काहीच नव्हते; ते केवळ मृत्यूने, अथवा क्षुधेने, व्यापले होते, कारण क्षुधा म्हणजेच मृत्यू.&#x27; मृत्यू शरीराची इच्छा करतो, अर्चना करतो आणि जल, पृथ्वी व वर्ष निर्माण करतो; मृत्यू स्वतःच घोडा बनतो, आणि त्याचे शरीर असलेले वर्ष एका वर्षानंतर अर्पण केले जाते — अश्वमेध म्हणजे मृत्यूचे आत्मार्पण, असे त्याचे स्पष्टीकरण. तिसरे ब्राह्मण देव आणि असुर यांच्यातील उद्गीथासाठीच्या स्पर्धेकडे वळते: मुख्य प्राण — मुखातील श्वास — वगळता प्रत्येक इंद्रिय पापाने दूषित होते; असुर त्याला भेदू शकत नाहीत — आणि म्हणूनच त्याच्यामुळेच देव विजयी होतात. त्याचा समारोप त्या प्रार्थनेने होतो जी परंपरेने कधीच विसरली नाही: &#x27;असत्यापासून मला सत्याकडे ने, अंधारापासून मला प्रकाशाकडे ने, मृत्यूपासून मला अमृतत्वाकडे ने&#x27; (असतो मा सद्गमय, 1.3.28).</p><p>चौथे ब्राह्मण हे या अध्यायाचे शिखर आहे: सृष्टीची कथा आतून पुन्हा सांगितली आहे. आरंभी हे जग पुरुषरूपात केवळ आत्माच होते; सभोवती पाहताना त्याला स्वतःशिवाय काहीच दिसले नाही आणि तो प्रथम म्हणाला, &#x27;मी आहे&#x27; — म्हणूनच &#x27;मी&#x27; हे नाव, आणि म्हणूनच प्रत्येक माणूस नावाला प्रतिसाद देतो. तो भ्याला, म्हणून भय हे दुसऱ्या गोष्टीचे असते; त्याने सोबतीची इच्छा केली आणि स्वतःचे विभाजन पती-पत्नी असे केले, त्यांच्यापासून मानवजात आणि मादीच्या रूपांतरांमधून प्राण्यांच्या सर्व जोड्या जन्माला आल्या. मग ते वाक्य येते ज्यावर संपूर्ण उपनिषद उभे आहे: &#x27;हा आत्मा आरंभी खरोखर ब्रह्मच होता. त्याने स्वतःला केवळ असे जाणले: मी ब्रह्म आहे (अहं ब्रह्मास्मि). म्हणून तो सर्व काही बनला&#x27; (1.4.10). हेच ब्राह्मण समाजाचे चार वर्ण निर्माण करते, सत्याचे सत्य म्हणून धर्माला राजसत्तेहूनही वर ठेवते आणि आत्मा पुत्र, धन किंवा इतर कोणत्याही गोष्टीहून प्रिय असल्याचे जाहीर करते (1.4.8).</p><p>शेवटची दोन ब्राह्मणे हे शिक्षण पोषण आणि रचना यांमध्ये उतरवतात. पाचवे ब्राह्मण पित्याने ध्यान आणि विधींनी निर्माण केलेल्या सात अन्नांचे (सप्तान्न) विवेचन करते — एक सर्व खाणाऱ्यांसाठी सामायिक, दोन देवांसाठी, एक पशूंसाठी, आणि तीन पित्याने स्वतःसाठी ठेवली: मन, वाणी आणि प्राण — आणि इंद्रियांची स्पर्धा मांडते, ज्यात वाणी आणि मन प्रत्येकी एक वर्ष शरीर सोडून जातात आणि ती नसली तरी चालते असे आढळते, पण प्राण निघण्याची तयारी करू लागतो तेव्हा शरीराचे जीवनच डळमळते. तेच तीन लोक आणि ते कसे जिंकायचे हेही निश्चित करते: मनुष्यलोक पुत्राने, पितृलोक विधींनी, देवलोक ज्ञानाने (1.5.16). सहावे ब्राह्मण सर्व काही एका त्रिकात आणते — नाम, रूप आणि कर्म — ज्यांची उगमस्थाने वाणी, मन आणि शरीर आहेत, आणि त्या त्रिकाला ते धारण करणाऱ्या आत्म्यामध्ये पुन्हा एकत्र करून अध्यायाचा समारोप करते.</p></div>
+<ul class="themes lang-en"><li>The aśvamedha horse as the cosmos: head the dawn, eye the sun, body the year (1.1.1–2)</li><li>&#x27;Nothing here in the beginning&#x27;: the world covered by Death, who is Hunger (1.2.1)</li><li>Gods and asuras contend for the chant; only the chief prāṇa cannot be pierced by evil (1.3.1–22)</li><li>&#x27;From the unreal lead me to the real&#x27; — asato mā sad gamaya (1.3.28)</li><li>The Self alone in the beginning: &#x27;I am I&#x27;, fear, desire, and the first division into two (1.4.1–4)</li><li>&#x27;I am Brahman&#x27; (aham brahmāsmi) — the Self knows itself and becomes all (1.4.10)</li><li>The seven foods of the Father, and the contest of speech, mind and breath (1.5.1–23)</li><li>Name, form and action: the threefold world gathered back into the Self (1.6.1–3)</li></ul><ul class="themes lang-mr"><li>विश्व म्हणून अश्वमेधाचा घोडा: शीर म्हणजे उषा, डोळा म्हणजे सूर्य, शरीर म्हणजे वर्ष (1.1.1–2)</li><li>&#x27;आरंभी येथे काहीच नव्हते&#x27;: क्षुधा असलेल्या मृत्यूने व्यापलेले जग (1.2.1)</li><li>देव आणि असुर उद्गीथासाठी स्पर्धा करतात; केवळ मुख्य प्राणालाच पाप भेदू शकत नाही (1.3.1–22)</li><li>&#x27;असत्यापासून मला सत्याकडे ने&#x27; — असतो मा सद्गमय (1.3.28)</li><li>आरंभी केवळ आत्मा: &#x27;मी आहे&#x27;, भय, इच्छा आणि दोनांत पहिले विभाजन (1.4.1–4)</li><li>&#x27;मी ब्रह्म आहे&#x27; (अहं ब्रह्मास्मि) — आत्मा स्वतःला जाणतो आणि सर्व बनतो (1.4.10)</li><li>पित्याची सात अन्ने आणि वाणी, मन व प्राण यांची स्पर्धा (1.5.1–23)</li><li>नाम, रूप आणि कर्म: त्रिविध जग आत्म्यामध्ये पुन्हा एकत्र (1.6.1–3)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="80"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">kaṇḍikā</span><span class="bl-mr lang-mr">कण्डिका</span> <input name="k" type="number" min="1" max="80" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Kaṇḍikās</h2>
+<h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 1 — The Aśvamedha — the Horse as the Cosmos</span><span class="bl-mr lang-mr">ब्राह्मण 1 — अश्वमेध — विश्वरूप अश्व</span></h3>
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.1.1</span><span class="bl-mr lang-mr">कण्डिका 1.1.1</span></span>
+  <span><span class="deva verse-first">ओम् उषा वा अश्वस्य मेध्यस्य शिरः। सूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निर्वैश्वानरः संवत्सर आत्माश्वस्य मेध्यस्य। द्यौः पृष्ठमन्तरिक्षमुदरं पृथिवी पाजस्यं दिशः पार्श्वे अवान्तरदिशः पर्शव ऋतवोऽङ्गानि मासाश्चार्धमासाश्च पर्वाण्यहोरात्राणि प्रतिष्ठा नक्षत्राण्यस्थीनि नभो मांसानि। ऊवध्यं सिकताः सिन्धवो गुदा यकृच्च क्लोमानश्च पर्वता ओषधयश्च वनस्पतयश्च लोमान्युद्यन्पूर्वार्धो निम्लोचञ्जघनार्धो यद्विजृम्भते तद्विद्योतते यद्विधूनुते तत्स्तनयति यन्मेहति तद्वर्षति वागेवास्य वाक्॥</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.1.2</span><span class="bl-mr lang-mr">कण्डिका 1.1.2</span></span>
+  <span><span class="deva verse-first">अहर्वा अश्वं पुरस्तान्महिमान्वजायत तस्य पूर्वे समुद्रे योनी रात्रिरेनं पश्चान्महिमान्वजायत तस्यापरे समुद्रे योनिरेतौ वा अश्वं महिमानावभितः सम्बभूवतुः। हयो भूत्वा देवानवहद्वाजी गन्धर्वानर्वासुरानश्वो मनुष्यान्समुद्र एवास्य बन्धुः समुद्रो योनिः॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 2 — Creation from Death</span><span class="bl-mr lang-mr">ब्राह्मण 2 — मृत्यूपासून सृष्टी</span></h3>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.1</span><span class="bl-mr lang-mr">कण्डिका 1.2.1</span></span>
+  <span><span class="deva verse-first">नैवेह किञ्चनाग्र आसीन्मृत्युनैवेदमावृतमासीदशनाययाशनाया हि मृत्युस्तन्मनोऽकुरुतात्मन्वी स्यामिति। सोऽर्चन्नचरत्तस्यार्चत आपोऽजायन्तार्चते वै मे कमभूदिति तदेवार्कस्यार्कत्वं कं ह वा अस्मै भवति य एवमेतदर्कस्यार्कत्वं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.2</span><span class="bl-mr lang-mr">कण्डिका 1.2.2</span></span>
+  <span><span class="deva verse-first">आपो वा अर्कस्तद्यदपां शर आसीत्तत्समहन्यत। सा पृथिव्यभवत्तस्यामश्राम्यत्तस्य श्रान्तस्य तप्तस्य तेजोरसो निरवर्तताग्निः॥</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.3</span><span class="bl-mr lang-mr">कण्डिका 1.2.3</span></span>
+  <span><span class="deva verse-first">स त्रेधात्मानं व्यकुरुतादित्यं तृतीयं वायुं तृतीयं स एष प्राणस्त्रेधा विहितः। तस्य प्राची दिक्शिरोऽसौ चासौ चेर्मौ। अथास्य प्रतीची दिक्पुच्छमसौ चासौ च सक्थ्यौ दक्षिणा चोदीची च पार्श्वे द्यौः पृष्ठमन्तरिक्षमुदरमियमुरः स एषोऽप्सु प्रतिष्ठितो यत्र क्वचैति तदेव प्रतितिष्ठत्येवं विद्वान्॥</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.4</span><span class="bl-mr lang-mr">कण्डिका 1.2.4</span></span>
+  <span><span class="deva verse-first">सोऽकामयत द्वितीयो म आत्मा जायेतेति स मनसा वाचं मिथुनं समभवदशनाया मृत्युस्तद्यद्रेत आसीत्स संवत्सरोऽभवत्। न ह पुरा ततः संवत्सर आस तमेतावन्तं कालमबिभः। यावान्संवत्सरस्तमेतावतः कालस्य परस्तादसृजत। तं जातमभिव्याददात्स भाणकरोत्सैव वागभवत॥</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.5</span><span class="bl-mr lang-mr">कण्डिका 1.2.5</span></span>
+  <span><span class="deva verse-first">स ऐक्षत यदि वा इममभिमंस्ये कनीयोऽन्नं करिष्य इति स तया वाचा तेनात्मनेदं सर्वमसृजत यदिदं किञ्चर्चो यजूंषि सामानि च्छन्दांसि यज्ञान्प्रजाः पशून्। स यद्यदेवासृजत तत्तदत्तुमध्रियत सर्वं वा अत्तीति तददितेरदितित्वं सर्वस्यैतस्यात्ता भवति सर्वमस्यान्नं भवति य एवमेतददितेरदितित्वं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.6</span><span class="bl-mr lang-mr">कण्डिका 1.2.6</span></span>
+  <span><span class="deva verse-first">सोऽकामयत भूयसा यज्ञेन भूयो यजेयेति। सोऽश्राम्यत्स तपोऽतप्यत तस्य श्रान्तस्य तप्तस्य यशो वीर्यमुदक्रामत्। प्राणा वै यशो वीर्यं तत्प्राणेषूत्क्रान्तेषु शरीरं श्वयितुमध्रियत तस्य शरीर एव मन आसीत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.2.7</span><span class="bl-mr lang-mr">कण्डिका 1.2.7</span></span>
+  <span><span class="deva verse-first">सोऽकामयत मेध्यं म इदं स्यादात्मन्व्यनेन स्यामिति। ततोऽश्वः समभवद्यदश्वत्तन्मेध्यमभूदिति तदेवाश्वमेधस्याश्वमेधत्वम्। एष ह वा अश्वमेधं वेद य एनमेवं वेद। तमनवरुध्यैवामन्यत। तं संवत्सरस्य परस्तादात्मन आलभत। पशून्देवताभ्यः प्रत्यौहत्। तस्मात्सर्वदेवत्यं प्रोक्षितं प्राजापत्यमालभन्ते। एष ह वा अश्वमेधो य एष तपति तस्य संवत्सर आत्मायमग्निरर्कस्तस्येमे लोका आत्मानस्तावेतावर्काश्वमेधौ। सो पुनरेकैव देवता भवति मृत्युरेवाप पुनर्मृत्युं जयति नैनं मृत्युराप्नोति मृत्युरस्यात्मा भवत्येतासां देवतानामेको भवति॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 3 — The Udgītha Contest of Gods and Asuras</span><span class="bl-mr lang-mr">ब्राह्मण 3 — देव आणि असुरांची उद्गीथ-स्पर्धा</span></h3>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.1</span><span class="bl-mr lang-mr">कण्डिका 1.3.1</span></span>
+  <span><span class="deva verse-first">द्वया ह प्राजापत्या देवाश्चासुराश्च ततः कानीयसा एव देवा ज्यायसा असुरास्त एषु लोकेष्वस्पर्धन्त ते ह देवा ऊचुर्हन्तासुरान्यज्ञ उद्गीथेनात्ययामेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.2</span><span class="bl-mr lang-mr">कण्डिका 1.3.2</span></span>
+  <span><span class="deva verse-first">ते ह वाचमूचुस्त्वं न उद्गायेति तथेति तेभ्यो वागुदगायत्। यो वाचि भोगस्तं देवेभ्य आगायद्यत्कल्याणं वदति तदात्मने। ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं वदति स एव स पाप्मा॥</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.3</span><span class="bl-mr lang-mr">कण्डिका 1.3.3</span></span>
+  <span><span class="deva verse-first">अथ ह प्राणमूचुस्त्वं न उद्गायेति तथेति तेभ्यः प्राण उदगायद्यः प्राणे भोगस्तं देवेभ्य आगायद्यत्कल्याणं जिघ्रति तदात्मने। ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं जिघ्रति स एव स पाप्मा॥</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.4</span><span class="bl-mr lang-mr">कण्डिका 1.3.4</span></span>
+  <span><span class="deva verse-first">अथ ह चक्षुरूचुस्त्वं न उद्गायेति तथेति तेभ्यश्चक्षुरुदगायत्। यश्चक्षुषि भोगस्तं देवेभ्य आगायद्यत्कल्याणं पश्यति तदात्मने। ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं पश्यति स एव स पाप्मा॥</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.5</span><span class="bl-mr lang-mr">कण्डिका 1.3.5</span></span>
+  <span><span class="deva verse-first">अथ ह श्रोत्रमूचुस्त्वं न उद्गायेति तथेति तेभ्यः श्रोत्रमुदगायद्यः श्रोत्रे भोगस्तं देवेभ्य आगायद्यत्कल्याणं शृणोति तदात्मने। ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं शृणोति स एव स पाप्मा॥</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.6</span><span class="bl-mr lang-mr">कण्डिका 1.3.6</span></span>
+  <span><span class="deva verse-first">अथ ह मन ऊचुस्त्वं न उद्गायेति तथेति तेभ्यो मन उदगायद्यो मनसि भोगस्तं देवेभ्य आगायद्यत्कल्याणं सङ्कल्पयति तदात्मने। ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं सङ्कल्पयति स एव स पाप्मैवमु खल्वेता देवताः पाप्मभिरुपासृजन्नेवमेनाः पाप्मनाविध्यन्॥</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.7</span><span class="bl-mr lang-mr">कण्डिका 1.3.7</span></span>
+  <span><span class="deva verse-first">अथ हेममासन्यं प्राणमूचुस्त्वं न उद्गायेति तथेति तेभ्य एष प्राण उदगायत्ते विदुरनेन वै न उद्गात्रात्येष्यन्तीति तमभिद्रुत्य पाप्मनाविव्यत्सन्स यथाश्मानमृत्वा लोष्टो विध्वंसेतैवं हैव विध्वंसमाना विष्वञ्चो विनेशुस्ततो देवा अभवन्परासुरा भवत्यात्मना परास्य द्विषन्भ्रातृव्यो भवति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.8</span><span class="bl-mr lang-mr">कण्डिका 1.3.8</span></span>
+  <span><span class="deva verse-first">ते होचुः क्व नु सोऽभूद्यो न इत्थमसक्तेत्ययमास्येऽन्तरिति सोऽयास्य आङ्गिरसोऽङ्गानां हि रसः॥</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.9</span><span class="bl-mr lang-mr">कण्डिका 1.3.9</span></span>
+  <span><span class="deva verse-first">सा वा एषा देवता दूर्नाम दूरं ह्यस्या मृत्युर्दूरं ह वा अस्मान्मृत्युर्भवति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.10</span><span class="bl-mr lang-mr">कण्डिका 1.3.10</span></span>
+  <span><span class="deva verse-first">सा वा एषा देवतैतासां देवतानां पाप्मानं मृत्युमपहत्य यत्रासां दिशामन्तस्तद्गमयाञ्चकार तदासां पाप्मनो विन्यदधात्तस्मान्न जनमियान्नान्तमियान्नेत्पाप्मानं मृत्युमन्ववायानीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.11</span><span class="bl-mr lang-mr">कण्डिका 1.3.11</span></span>
+  <span><span class="deva verse-first">सा वा एषा देवतैतासां देवतानां पाप्मानं मृत्युमपहत्याथैना मृत्युमत्यवहत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.12</span><span class="bl-mr lang-mr">कण्डिका 1.3.12</span></span>
+  <span><span class="deva verse-first">स वै वाचमेव प्रथमामत्यवहत्; सा यदा मृत्युमत्यमुच्यत सोऽग्निरभवत्; सोऽयमग्निः परेण मृत्युमतिक्रान्तो दीप्यते॥</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.13</span><span class="bl-mr lang-mr">कण्डिका 1.3.13</span></span>
+  <span><span class="deva verse-first">अथ प्राणमत्यवहत्; स यदा मृत्युमत्यमुच्यत स वायुरभवत्; सोऽयं वायुः परेण मृत्युमतिक्रान्तः पवते॥</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.14</span><span class="bl-mr lang-mr">कण्डिका 1.3.14</span></span>
+  <span><span class="deva verse-first">अथ चक्षुरत्यवहत्, तद्यदा मृत्युमत्यमुच्यत स आदित्योऽभवत्; सोऽसावादित्यः परेण मृत्युमतिक्रान्तस्तपति॥</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.15</span><span class="bl-mr lang-mr">कण्डिका 1.3.15</span></span>
+  <span><span class="deva verse-first">अथ श्रोत्रमत्यवहत्, तद्यदा मृत्युमत्यमुच्यत ता दिशोऽभवंस्ता इमा दिशः परेण मृत्युमतिक्रान्ताः॥</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.16</span><span class="bl-mr lang-mr">कण्डिका 1.3.16</span></span>
+  <span><span class="deva verse-first">अथ मनोऽत्यवहत्, तद्यदा मृत्युमत्यमुच्यत स चन्द्रमा अभवत्; सोऽसौ चन्द्रः परेण मृत्युमतिक्रान्तो भात्येवं ह वा एनमेषा देवता मृत्युमतिवहति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.17</span><span class="bl-mr lang-mr">कण्डिका 1.3.17</span></span>
+  <span><span class="deva verse-first">अथात्मनेऽन्नाद्यमागायद्यद्धि किञ्चान्नमद्यतेऽनेनैव तदद्यत इह प्रतितिष्ठति॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.18</span><span class="bl-mr lang-mr">कण्डिका 1.3.18</span></span>
+  <span><span class="deva verse-first">ते देवा अब्रुवन्नेतावद्वा इदं सर्वं यदन्नं तदात्मन आगासीरनु नोऽस्मिन्नन्न आभजस्वेति ते वै माभिसंविशतेति तथेति तं समन्तं परिण्यविशन्त। तस्माद्यदनेनान्नमत्ति तेनैतास्तृप्यन्त्येवं ह वा एनं स्वा अभिसंविशन्ति भर्ता स्वानां श्रेष्ठः पुर एता भवत्यन्नादोऽधिपतिर्य एवं वेद य उ हैवंविदं स्वेषु प्रति प्रतिर्बुभूषति न हैवालं भार्येभ्यो भवत्यथ य एवैतमनु भवति यो वैतमनु भार्यान्बुभूर्षति स हैवालं भार्येभ्यो भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.19</span><span class="bl-mr lang-mr">कण्डिका 1.3.19</span></span>
+  <span><span class="deva verse-first">सोऽयास्य आङ्गिरसोऽङ्गानां हि रसः प्राणो वा अङ्गानां रसः प्राणो हि वा अङ्गानां रसस्तस्माद्यस्मात्कस्माच्चाङ्गात्प्राण उत्क्रामति तदेव तच्छुष्यत्येष हि वा अङ्गानां रसः॥</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.20</span><span class="bl-mr lang-mr">कण्डिका 1.3.20</span></span>
+  <span><span class="deva verse-first">एष उ एव बृहस्पतिर्वाग्वै बृहती तस्या एष पतिस्तस्मादु बृहस्पतिः॥</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.21</span><span class="bl-mr lang-mr">कण्डिका 1.3.21</span></span>
+  <span><span class="deva verse-first">एष उ एव ब्रह्मणस्पतिर्वाग्वै ब्रह्म तस्या एष पतिस्तस्मादु ब्रह्मणस्पतिः॥</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.22</span><span class="bl-mr lang-mr">कण्डिका 1.3.22</span></span>
+  <span><span class="deva verse-first">एष उ एव साम वाग्वै सामैष सा चामश्चेति तत्साम्नः सामत्वम्। यद्वेव समः प्लुषिणा समो मशकेन समो नागेन सम एभिस्त्रिभिर्लोकैः समोऽनेन सर्वेण तस्माद्वेव सामाश्नुते साम्नः सायुज्यं सलोकतां य एवमेतत्साम वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.23</span><span class="bl-mr lang-mr">कण्डिका 1.3.23</span></span>
+  <span><span class="deva verse-first">एष उ वा उद्गीथः प्राणो वा उत्प्राणेन हीदं सर्वमुत्तब्धं वागेव गीथोच्च गीथा चेति स उद्गीथः॥</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.24</span><span class="bl-mr lang-mr">कण्डिका 1.3.24</span></span>
+  <span><span class="deva verse-first">तद्धापि ब्रह्मदत्तश्चैकितानेयो राजानं भक्षयन्नुवाचायं त्यस्य राजा मूर्धानं विपातयताद्यदितोऽयास्य आङ्गिरसोऽन्येनोदगायदिति वाचा च ह्येव स प्राणेन चोदगायदिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.25</span><span class="bl-mr lang-mr">कण्डिका 1.3.25</span></span>
+  <span><span class="deva verse-first">तस्य हैतस्य साम्नो यः स्वं वेद भवति हास्य स्वं तस्य वै स्वर एव स्वं तस्मादार्त्विज्यं करिष्यन्वाचि स्वरमिच्छेत तया वाचा स्वरसम्पन्नयार्त्विज्यं कुर्यात्तस्माद्यज्ञे स्वरवन्तं दिदृक्षन्त एव। अथो यस्य स्वं भवति भवति हास्य स्वं य एवमेतत्साम्नः स्वं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.26</span><span class="bl-mr lang-mr">कण्डिका 1.3.26</span></span>
+  <span><span class="deva verse-first">तस्य हैतस्य साम्नो यः सुवर्णं वेद भवति हास्य सुवर्णं तस्य वै स्वर एव सुवर्णं भवति हास्य सुवर्णं य एवमेतत्साम्नः सुवर्णं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.27</span><span class="bl-mr lang-mr">कण्डिका 1.3.27</span></span>
+  <span><span class="deva verse-first">तस्य हैतस्य साम्नो यः प्रतिष्ठां वेद प्रति ह तिष्ठति तस्य वै वागेव प्रतिष्ठा वाचि हि खल्वेष एतत्प्राणः प्रतिष्ठितो गीयतेऽन्न इत्यु हैक आहुः॥</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.3.28</span><span class="bl-mr lang-mr">कण्डिका 1.3.28</span></span>
+  <span><span class="deva verse-first">अथातः पवमानानामेवाभ्यारोहः स वै खलु प्रस्तोता साम प्रस्तौति स यत्र प्रस्तुयात्तदेतानि जपेत्। असतो मा सद्गमय तमसो मा ज्योतिर्गमय मृत्योर्मामृतं गमयेति। स यदाहासतो मा सद्गमयेति मृत्युर्वा असत्सदमृतं मृत्योर्मामृतं गमयामृतं मा कुर्वित्येवैतदाह तमसो मा ज्योतिर्गमयेति मृत्युर्वै तमो ज्योतिरमृतं मृत्योर्मामृतं गमयामृतं मा कुर्वित्येवैतदाह मृत्योर्मामृतं गमयेति नात्र तिरोहितमिवास्ति। अथ यानीतराणि स्तोत्राणि तेष्वात्मनेऽन्नाद्यमागायेत्तस्मादु तेषु वरं वृणीत यं कामं कामयेत तं स एष एवंविदुद्गातात्मने वा यजमानाय वा यं कामं कामयते तमागायति तद्धैतल्लोकजिदेव न हैवालोक्यताया आशास्ति य एवमेतत्साम वेद॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 4 — Creation and &#x27;I Am Brahman&#x27;</span><span class="bl-mr lang-mr">ब्राह्मण 4 — सृष्टी आणि 'मी ब्रह्म आहे'</span></h3>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.1</span><span class="bl-mr lang-mr">कण्डिका 1.4.1</span></span>
+  <span><span class="deva verse-first">आत्मैवेदमग्र आसीत्पुरुषविधः सोऽनुवीक्ष्य नान्यदात्मनोऽपश्यत्सोऽहमस्मीत्यग्रे व्याहरत्ततोऽहन्नामाभवत् तस्मादप्येतर्ह्यामन्त्रितोऽहमयमित्येवाग्र उक्त्वाथान्यन्नाम प्रब्रूते यदस्य भवति स यत्पूर्वोऽस्मात्सर्वस्मात्सर्वान्पाप्मन औषत्तस्मात्पुरुष ओषति ह वै स तं योऽस्मात्पूर्वो बुभूषति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.2</span><span class="bl-mr lang-mr">कण्डिका 1.4.2</span></span>
+  <span><span class="deva verse-first">सोऽबिभेत्तस्मादेकाकी बिभेति स हायमीक्षां चक्रे यन्मदन्यन्नास्ति कस्मान्नु बिभेमीति तत एवास्य भयं वीयाय कस्माद्ध्यभेष्यद्द्वितीयाद्वै भयं भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.3</span><span class="bl-mr lang-mr">कण्डिका 1.4.3</span></span>
+  <span><span class="deva verse-first">स वै नैव रेमे तस्मादेकाकी न रमते स द्वितीयमैच्छत्। स हैतावानास यथा स्त्रीपुमांसौ सम्परिष्वक्तौ स इममेवात्मानं द्वेधापातयत्ततः पतिश्च पत्नी चाभवतां तस्मादिदमर्धबृगलमिव स्व इति ह स्माह याज्ञवल्क्यस्तस्मादयमाकाशः स्त्रिया पूर्यत एव तां समभवत्ततो मनुष्या अजायन्त॥</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.4</span><span class="bl-mr lang-mr">कण्डिका 1.4.4</span></span>
+  <span><span class="deva verse-first">सो हेयमीक्षाञ्चक्रे कथं नु मात्मन एव जनयित्वा सम्भवति हन्त तिरोऽसानीति सा गौरभवदृषभ इतरस्तां समेवाभवत्ततो गावोऽजायन्त बडबेतराभवदश्ववृष इतरो गर्दभीतरा गर्दभ इतरस्तां समेवाभवत्तत एकशफमजायताजेतराभवद्बस्त इतरोऽविरितरा मेष इतरस्तां समेवाभवत्ततोऽजावयोऽजायन्तैवमेव यदिदं किञ्च मिथुनमा पिपीलिकाभ्यस्तत्सर्वमसृजत॥</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.5</span><span class="bl-mr lang-mr">कण्डिका 1.4.5</span></span>
+  <span><span class="deva verse-first">सोऽवेदहं वाव सृष्टिरस्म्यहं हीदं सर्वमसृक्षीति ततः सृष्टिरभवत्सृष्ट्यां हास्यैतस्यां भवति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.6</span><span class="bl-mr lang-mr">कण्डिका 1.4.6</span></span>
+  <span><span class="deva verse-first">अथेत्यभ्यमन्थत्स मुखाच्च योनेर्हस्ताभ्यां चाग्निमसृजत तस्मादेतदुभयमलोमकमन्तरतोऽलोमका हि योनिरन्तरतः। तद्यदिदमाहुरमुं यजामुं यजेत्येकैकं देवमेतस्यैव सा विसृष्टिरेष उ ह्येव सर्वे देवाः।</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.7</span><span class="bl-mr lang-mr">कण्डिका 1.4.7</span></span>
+  <span><span class="deva verse-first">तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यामेव व्याक्रियतासौनामायमिदंरूप इति तदिदमप्येतर्हि नामरूपाभ्यामेव व्याक्रियतेऽसौनामायमिदंरूप इति स एष इह प्रविष्टः।</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.8</span><span class="bl-mr lang-mr">कण्डिका 1.4.8</span></span>
+  <span><span class="deva verse-first">तदेतत्प्रेयः पुत्रात्प्रेयो वित्तात्प्रेयोऽन्यस्मात्सर्वस्मादन्तरतरं यदयमात्मा। स योऽन्यमात्मानः प्रियं ब्रुवाणं ब्रूयात्प्रियं रोत्स्यतीतीश्वरो ह तथैव स्यादात्मानमेव प्रियमुपासीत स य आत्मानमेव प्रियमुपास्ते न हास्य प्रियं प्रमायुकं भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.9</span><span class="bl-mr lang-mr">कण्डिका 1.4.9</span></span>
+  <span><span class="deva verse-first">तदाहुर्यद्ब्रह्मविद्यया सर्वं भविष्यन्तो मनुष्या मन्यन्ते। किमु तद्ब्रह्मावेद्यस्मात्तत्सर्वमभवदिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.10</span><span class="bl-mr lang-mr">कण्डिका 1.4.10</span></span>
+  <span><span class="deva verse-first">ब्रह्म वा इदमग्र आसीत्तदात्मानमेवावेत्। अहं ब्रह्मास्मीति।</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.11</span><span class="bl-mr lang-mr">कण्डिका 1.4.11</span></span>
+  <span><span class="deva verse-first">ब्रह्म वा इदमग्र आसीदेकमेव तदेकं सन्न व्यभवत्।</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.12</span><span class="bl-mr lang-mr">कण्डिका 1.4.12</span></span>
+  <span><span class="deva verse-first">स नैव व्यभवत्स विशमसृजत यान्येतानि देवजातानि गणश आख्यायन्ते वसवो रुद्रा आदित्या विश्वेदेवा मरुत इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.13</span><span class="bl-mr lang-mr">कण्डिका 1.4.13</span></span>
+  <span><span class="deva verse-first">स नैव व्यभवत्स शौद्रं वर्णममृजत पूषणमियं वै पूषेयं हीदं सर्वं पुष्यति यदिदं किञ्च॥</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.14</span><span class="bl-mr lang-mr">कण्डिका 1.4.14</span></span>
+  <span><span class="deva verse-first">स नैव व्यभवत्तच्छ्रेयोरूपमत्यसृजत धर्मं तदेतत्क्षत्रस्य क्षत्त्रं यद्धर्मस्तस्माद्धर्मात्परं नास्त्यथो अबलीयान्बलीयांसमाशंसते धर्मेण यथा राज्ञैवं यो वै स धर्मः सत्यं वै तत्तस्मात्सत्यं वदन्तमाहुर्धर्मं वदतीति धर्मं वा वदन्तं सत्यं वदतीत्येतद्ध्येवैतदुभयं भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.15</span><span class="bl-mr lang-mr">कण्डिका 1.4.15</span></span>
+  <span><span class="deva verse-first">तदेतद्ब्रह्म क्षत्रं विट्शूद्रस्तदग्निनैव देवेषु ब्रह्माभवद्ब्राह्मणो मनुष्येषु क्षत्रियेण क्षत्रियो वैश्येन वैश्यः शूद्रेण शूद्रस्तस्मादग्नावेव देवेषु लोकमिच्छन्ते ब्राह्मणे मनुष्येष्वेताभ्यां हि रूपाभ्यां ब्रह्माभवत्।</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.16</span><span class="bl-mr lang-mr">कण्डिका 1.4.16</span></span>
+  <span><span class="deva verse-first">अथो अयं वा आत्मा सर्वेषां भूतानां लोकः</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.4.17</span><span class="bl-mr lang-mr">कण्डिका 1.4.17</span></span>
+  <span><span class="deva verse-first">आत्मैवेदमग्र आसीदेक एव</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 5 — The Seven Foods</span><span class="bl-mr lang-mr">ब्राह्मण 5 — सात अन्ने</span></h3>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.1</span><span class="bl-mr lang-mr">कण्डिका 1.5.1</span></span>
+  <span><span class="deva verse-first">यत्सप्तान्नानि मेधया तपसाजनयत्पिता।</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.2</span><span class="bl-mr lang-mr">कण्डिका 1.5.2</span></span>
+  <span><span class="deva verse-first">यत्सप्तान्नानि मेधया तपसाजनयत्पितेति मेधया हि तपसाजनयत्पिता।</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.3</span><span class="bl-mr lang-mr">कण्डिका 1.5.3</span></span>
+  <span><span class="deva verse-first">त्रीण्यात्मनेऽकुरुतेति मनो वाचं प्राणं तान्यात्मनेऽकुरुतान्यत्रमना अभूवं नादर्शमन्यत्रमना अभूवं नाश्रौषमिति मनसा ह्येव पश्यति मनसा शृणोति।</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.4</span><span class="bl-mr lang-mr">कण्डिका 1.5.4</span></span>
+  <span><span class="deva verse-first">त्रयो लोका एत एव वागेवायं लोको मनोऽन्तरिक्षलोकः प्राणोऽसौ लोकः॥</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.5</span><span class="bl-mr lang-mr">कण्डिका 1.5.5</span></span>
+  <span><span class="deva verse-first">त्रयो वेदा एत एव वागेवर्ग्वेदो मनो यजुर्वेदः प्राणः सामवेदः॥</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.6</span><span class="bl-mr lang-mr">कण्डिका 1.5.6</span></span>
+  <span><span class="deva verse-first">देवाः पितरो मनुष्या एत एव वागेव देवा मनः पितरः प्राणो मनुष्याः॥</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.7</span><span class="bl-mr lang-mr">कण्डिका 1.5.7</span></span>
+  <span><span class="deva verse-first">पिता माता प्रजैत एव मन एव पिता वाङ्माता प्राणः प्रजा॥</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.8</span><span class="bl-mr lang-mr">कण्डिका 1.5.8</span></span>
+  <span><span class="deva verse-first">विज्ञातं विजिज्ञास्यमविज्ञातमेत एव यत्किञ्च विज्ञातं वाचस्तद्रूपं वाग्घि विज्ञाता वागेनं तद्भूत्वावति॥</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.9</span><span class="bl-mr lang-mr">कण्डिका 1.5.9</span></span>
+  <span><span class="deva verse-first">यत्किञ्च विजिज्ञास्यं मनसस्तद्रूपं मनो हि विजिज्ञास्यं मन एनं तद्भूत्वावति॥</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.10</span><span class="bl-mr lang-mr">कण्डिका 1.5.10</span></span>
+  <span><span class="deva verse-first">यत्किञ्चाविज्ञातं प्राणस्य तद्रूपं प्राणो ह्यविज्ञातः प्राण एनं तद्भूत्वावति॥</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.11</span><span class="bl-mr lang-mr">कण्डिका 1.5.11</span></span>
+  <span><span class="deva verse-first">तस्यै वाचः पृथिवी शरीरं ज्योतीरूपमयमग्निस्तद्यावत्येव वाक्तावती पृथिवी तावानयमग्निः॥</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.12</span><span class="bl-mr lang-mr">कण्डिका 1.5.12</span></span>
+  <span><span class="deva verse-first">अथैतस्य मनसो द्यौः शरीरं ज्योतीरूपमसावादित्यस्तद्यावदेव मनस्तावती द्यौस्तावानसावादित्यस्तौ मिथुनं समैतां ततः प्राणोऽजायत स इन्द्रः स एषोऽसपत्नो द्वितीयो वै सपत्नो नास्य सपत्नो भवति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.13</span><span class="bl-mr lang-mr">कण्डिका 1.5.13</span></span>
+  <span><span class="deva verse-first">अथैतस्य प्राणस्यापः शरीरं ज्योतीरूपमसौ चन्द्रस्तद्यावानेव प्राणस्तावत्य आपस्तावानसौ चन्द्रस्त एते सर्व एव समाः सर्वेऽनन्ताः स यो हैतानन्तवत उपास्तेऽन्तवन्तं स लोकं जयत्यथ यो हैताननन्तानुपास्तेऽनन्तं स लोकं जयति॥</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.14</span><span class="bl-mr lang-mr">कण्डिका 1.5.14</span></span>
+  <span><span class="deva verse-first">स एष संवत्सरः प्रजापतिः षोडशकलस्तस्य रात्रय एव पञ्चदश कला ध्रुवैवास्य षोडशी कला स रात्रिभिरेवा च पूर्यतेऽप च क्षीयते सोऽमावास्यां रात्रिमेतया षोडश्या कलया सर्वमिदं प्राणभृदनुप्रविश्य ततः प्रातर्जायते तस्मादेतां रात्रिं प्राणभृतः प्राणं न विच्छिन्द्यादपि कृकलासस्यैतस्या एव देवताया अपचित्यै॥</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.15</span><span class="bl-mr lang-mr">कण्डिका 1.5.15</span></span>
+  <span><span class="deva verse-first">यो वै स संवत्सरः प्रजापतिः षोडशकलोऽयमेव स योऽयमेवंवित्पुरुषस्तस्य वित्तमेव पञ्चदश कला आत्मैवास्य षोडशी कला स वित्तेनैवा च पूर्यतेऽप च क्षीयते तदेतन्नभ्यं यदयमात्मा प्रधिर्वित्तं तस्माद्यद्यपि सर्वज्यानिं जीयत आत्मना चेज्जीवति प्रधिनागादित्येवाहुः॥</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.16</span><span class="bl-mr lang-mr">कण्डिका 1.5.16</span></span>
+  <span><span class="deva verse-first">अथ त्रयो वाव लोका मनुष्यलोकः पितृलोको देवलोक इति सोऽयं मनुष्यलोकः पुत्रेणैव जय्यो नान्येन कर्मणा कर्मणा पितृलोको विद्यया देवलोको देवलोको वै लोकानां श्रेष्ठस्तस्माद्विद्यां प्रशंसन्ति॥</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.17</span><span class="bl-mr lang-mr">कण्डिका 1.5.17</span></span>
+  <span><span class="deva verse-first">अथातः सम्प्रत्तिर्यदा प्रैष्यन्मन्यतेऽथ पुत्रमाह त्वं ब्रह्म त्वं यज्ञस्त्वं लोक इति स पुत्रः प्रत्याहाहं ब्रह्माहं यज्ञोऽहं लोक इति यद्वै किञ्चानूक्तं तस्य सर्वस्य ब्रह्मेत्येकता।</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.18</span><span class="bl-mr lang-mr">कण्डिका 1.5.18</span></span>
+  <span><span class="deva verse-first">पृथिव्यै चैनमग्नेश्च दैवी वागाविशति सा वै दैवी वाग्यया यद्यदेव वदति तत्तद्भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.19</span><span class="bl-mr lang-mr">कण्डिका 1.5.19</span></span>
+  <span><span class="deva verse-first">दिवश्चैनमादित्याच्च दैवं मन आविशति तद्वै दैवं मनो येनानन्द्येव भवत्यथो न शोचति॥</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.20</span><span class="bl-mr lang-mr">कण्डिका 1.5.20</span></span>
+  <span><span class="deva verse-first">अद्भ्यश्चैनं चन्द्रमसश्च दैवः प्राण आविशति स वै दैवः प्राणो यः सञ्चरंश्चासञ्चरंश्च न व्यथतेऽथो न रिष्यति स एवंवित्सर्वेषां भूतानामात्मा भवति यथैषा देवतैवं स यथैतां देवतां सर्वाणि भूतान्यवन्त्येवं हैवंविदं सर्वाणि भूतान्यवन्ति।</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.21</span><span class="bl-mr lang-mr">कण्डिका 1.5.21</span></span>
+  <span><span class="deva verse-first">अथातो व्रतमीमांसा प्रजापतिर्ह कर्माणि ससृजे तानि सृष्टान्यन्योन्येनास्पर्धन्त वदिष्याम्येवाहमिति वाग्दध्रे द्रक्ष्याम्यहमिति चक्षुः श्रोष्याम्यहमिति श्रोत्रमेवमन्यानि कर्माणि यथाकर्म तानि मृत्युः श्रमो भूत्वोपयेमे तान्याप्नोत्तान्याप्त्वा मृत्युरवारुन्ध तस्माच्छ्राम्यत्येव वाक्श्राम्यति चक्षुः श्राम्यति श्रोत्रमथेममेव नाप्नोद्योऽयं मध्यमः प्राणस्तानि ज्ञातुं दध्रिरे।</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.22</span><span class="bl-mr lang-mr">कण्डिका 1.5.22</span></span>
+  <span><span class="deva verse-first">अथाधिदैवतं ज्वलिष्याम्येवाहमित्यग्निर्दध्रे तप्स्याम्यहमित्यादित्यो भास्याम्यहमिति चन्द्रमा एवमन्या देवता यथादैवतं स यथैषां प्राणानां मध्यमः प्राण एवमेतासां देवतानां वायुर्म्लोचन्ति ह्यन्या देवता न वायुः सैषानस्तमिता देवता यद्वायुः॥</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.5.23</span><span class="bl-mr lang-mr">कण्डिका 1.5.23</span></span>
+  <span><span class="deva verse-first">अथैष श्लोको भवति</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 6 — Name, Form and Work</span><span class="bl-mr lang-mr">ब्राह्मण 6 — नाम, रूप आणि कर्म</span></h3>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.6.1</span><span class="bl-mr lang-mr">कण्डिका 1.6.1</span></span>
+  <span><span class="deva verse-first">त्रयं वा इदं नाम रूपं कर्म तेषां नाम्नां वागित्येतदेषामुक्थमतो हि सर्वाणि नामान्युत्तिष्ठन्ति। एतदेषां सामैतद्धि सर्वैर्नामभिः सममेतदेषां ब्रह्मैतद्धि सर्वाणि नामानि बिभर्ति॥</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.6.2</span><span class="bl-mr lang-mr">कण्डिका 1.6.2</span></span>
+  <span><span class="deva verse-first">अथ रूपाणां चक्षुरित्येतदेषामुक्थमतो हि सर्वाणि रूपाण्युत्तिष्ठन्त्येतदेषां सामैतद्धि सर्वै रूपैः सममेतदेषां ब्रह्मैतद्धि सर्वाणि रूपाणि बिभर्ति॥</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 1.6.3</span><span class="bl-mr lang-mr">कण्डिका 1.6.3</span></span>
+  <span><span class="deva verse-first">अथ कर्मणामात्मेत्येतदेषामुक्थमतो हि सर्वाणि कर्माण्युत्तिष्ठन्त्येतदेषां सामैतद्धि सर्वैः कर्मभिः सममेतदेषां ब्रह्मैतद्धि सर्वाणि कर्माणि बिभर्ति तदेतत्त्रयं सदेकमयमात्मात्मो एकः सन्नेतत्त्रयं तदेतदमृतं सत्त्येन च्छन्नं प्राणो वा अमृतं नामरूपे सत्त्यं ताभ्यामयं प्राणश्छन्नः॥</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Bṛhadāraṇyaka library</div></a><a class="next" href="../adhyaya-02/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 2 — Conditioned Brahman Refuted, the Self Declared: Neti Neti and the Honey-Doctrine</div></a></div>
+
+<div class="jayjay end deva">॥ असतो मा सद्गमय ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bṛhadāraṇyaka Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">बृहदारण्यक उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brihadaranyaka-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

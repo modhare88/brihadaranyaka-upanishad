@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 5 — The Khila Meditations: Fullness, the Three Da&#x27;s, and the Gāyatrī — Bṛhadāraṇyaka Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Bṛhadāraṇyaka Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ असतो मा सद्गमय ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Bṛhadāraṇyaka</span><span class="bl-mr lang-mr">बृहदारण्यक</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 5 — The Khila Meditations: Fullness, the Three Da&#x27;s, and the Gāyatrī</span><span class="bl-mr lang-mr">अध्याय 5 — खिल ध्यानसाधना: पूर्णता, तीन 'द' आणि गायत्री</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 5 — The Khila Meditations: Fullness, the Three Da&#x27;s, and the Gāyatrī</span><span class="bl-mr lang-mr">अध्याय 5 — खिल ध्यानसाधना: पूर्णता, तीन 'द' आणि गायत्री</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">पञ्चमोऽध्यायः</div>
+<p class="meta">The Khila-kāṇḍa opens with pūrṇam adaḥ: fifteen short meditations — the three Da&#x27;s, the heart, Satya, speech as a cow, the path after death, and the Gāyatrī · Units 5.1.1–5.15.1 &middot; 30 kaṇḍikās</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fifth adhyāya opens the Khila-kāṇḍa, the supplements — and it opens with the most famous sentence in the whole Upaniṣad, which serves the Bṛhadāraṇyaka as its śānti-pāṭha: &#x27;Oṃ. That is full; this is full. From fullness, fullness comes forth; taking fullness from fullness, fullness alone remains&#x27; (pūrṇam adaḥ, 5.1.1). What follows is not an argument but a garland: fifteen short brāhmaṇas, most of a single kaṇḍikā, each a meditation (upāsana) that takes some familiar thing — a syllable, an organ, an element, a metre — and reads Brahman in it. The khila chapters gather what the great dialogues presupposed: the contemplative practices by which the teaching is made one&#x27;s own.</p><p>The second brāhmaṇa is the beloved story of the three Da&#x27;s. The three classes of Prajāpati&#x27;s sons — gods, men and asuras — finish their studentship and ask their father for a word; to each he utters the same syllable, Da, and each hears the virtue it most lacks: the gods, dāmyata, restrain yourselves; men, datta, give; the asuras, dayadhvam, be compassionate. &#x27;The same syllable is repeated by the heavenly voice, the thunder: Da, Da, Da — restrain, give, be compassionate; therefore one should practise these three&#x27; (5.2.3). Around it stand the heart and truth brāhmaṇas: hṛdaya, the heart, is Brahman, its three syllables enjoining bring, give and know (5.3.1); in the beginning was Satya alone, gross and subtle, and he who knows that great, adorable first-born wins the worlds (5.4.1); and Satya is analysed syllable by syllable — sa and ya the truth, ti the untruth enclosed between them (5.5.2).</p><p>The middle brāhmaṇas meditate the Self&#x27;s seats and powers. The being in the heart, identified with the mind and shining like a grain of rice or barley, is the ruler of all (5.6.1). Lightning is Brahman because it scatters (vidyut) the darkness (5.7.1). Speech is a cow whose four teats are the ritual cries svāhā, vaṣaṭ, hanta and svadhā, and whose calf is the mind (5.8.1). The fire within a man that digests his food is Vaiśvānara, whose sound is heard when the ears are stopped (5.9.1). Then the sequence turns to death and beyond: the departing man passes through the opening the air makes for him, &#x27;like the hole of a chariot-wheel&#x27;, up through the sun and moon to a world where there is no snow and no decrepitude (5.10.1); the supreme austerities are to know suffering, the cremation ground and death itself aright (5.11.1); and food and the vital force correct each other&#x27;s claims — food rots without prāṇa, prāṇa does not move without food (5.12.1).</p><p>The last brāhmaṇas gather the prāṇa-meditations and the metre. Prāṇa is meditated in turn as the Uktha, the hymn that raises the universe; as the Arka; as the Sāman; and as the Kṣatra, the power that protects from hurt (5.13.1–4). The fourteenth brāhmaṇa, the longest of the chapter, expounds the Gāyatrī: earth, sky and heaven are her first eight-syllabled foot, the three Vedas her second, breath and its pairs her third, and the sun her fourth, &#x27;turīya&#x27; foot, visible beyond — and because the Gāyatrī is also the breath that saves (gaya) what sings, the meditation ends in the verse the whole tradition took from it, tat savitur vareṇyam. The chapter closes with the prayer of the golden vessel — the face of Truth hidden by a golden disc, begged to unveil itself — the same mantras that close the Īśāvāsya (5.15.1).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पाचवा अध्याय खिलकाण्ड — पुरवण्या — उघडतो, आणि तो संपूर्ण उपनिषदातील सर्वांत प्रसिद्ध वाक्याने उघडतो, जे बृहदारण्यकाचा शांतिपाठ म्हणून काम करते: &#x27;ॐ. ते पूर्ण आहे; हे पूर्ण आहे. पूर्णातून पूर्ण निघते; पूर्णातून पूर्ण काढले तरी पूर्णच उरते&#x27; (पूर्णम् अदः, 5.1.1). पुढे येणारे हे युक्तिवाद नसून एक माला आहे: पंधरा लहान ब्राह्मणे, बहुतेक एकेक कण्डिकेची, प्रत्येक एक उपासना जी एखादी परिचित गोष्ट — एक अक्षर, एक इंद्रिय, एक भूत, एक छंद — घेते आणि त्यात ब्रह्म वाचते. खिल अध्याय महान संवादांनी गृहीत धरलेल्या गोष्टी गोळा करतात: ज्या चिंतनपद्धतींनी शिक्षण आपलेसे केले जाते त्या.</p><p>दुसरे ब्राह्मण म्हणजे तीन द ची प्रिय कथा. प्रजापतीच्या पुत्रांचे तीन वर्ग — देव, मनुष्य आणि असुर — विद्यार्थिदशा संपवून पित्याकडे एक शब्द मागतात; प्रत्येकाला तो तेच अक्षर उच्चारतो, द, आणि प्रत्येकाला त्याला सर्वांत जास्त उणीव असलेला गुण ऐकू येतो: देवांना, दाम्यत, स्वतःला आवरा; मनुष्यांना, दत्त, द्या; असुरांना, दयध्वम्, दया करा. &#x27;तेच अक्षर स्वर्गीय वाणी, मेघगर्जना, पुन्हा उच्चारते: द, द, द — आवरा, द्या, दया करा; म्हणून या तिघांचा अभ्यास करावा&#x27; (5.2.3). त्याच्या भोवती हृदय आणि सत्य यांची ब्राह्मणे उभी आहेत: हृदय हे ब्रह्म आहे, त्याची तीन अक्षरे आणा, द्या आणि जाणा अशी आज्ञा देतात (5.3.1); आरंभी स्थूल आणि सूक्ष्म असे केवळ सत्यच होते, आणि जो त्या महान, पूजनीय अग्रजाला जाणतो तो लोक जिंकतो (5.4.1); आणि सत्याचे अक्षरशः विश्लेषण केले जाते — स आणि य म्हणजे सत्य, ति म्हणजे त्यांच्यामध्ये बंदिस्त असलेले असत्य (5.5.2).</p><p>मधली ब्राह्मणे आत्म्याची स्थाने आणि शक्ती यांचे ध्यान करतात. हृदयातील भूत, मनाशी एकरूप आणि तांदळाच्या किंवा जवाच्या दाण्याप्रमाणे चमकणारे, हे सर्वांचा शासक आहे (5.6.1). विद्युत् अंधाराला विखुरते म्हणून ती ब्रह्म आहे (5.7.1). वाणी ही एक गाय आहे जिचे चार स्तन म्हणजे स्वाहा, वषट्, हन्त आणि स्वधा हे विधिउद्गार आणि जिचे वासरू म्हणजे मन (5.8.1). माणसाच्या आत त्याचे अन्न पचवणारा अग्नी म्हणजे वैश्वानर, ज्याचा आवाज कान बंद केल्यावर ऐकू येतो (5.9.1). मग हा क्रम मृत्यू आणि त्यापलीकडे वळतो: निघणारा माणूस वायू त्याच्यासाठी करतो त्या छिद्रातून, &#x27;रथाच्या चाकाच्या भोकाप्रमाणे&#x27;, सूर्य आणि चंद्र यांच्यामधून वर अशा लोकात जातो जिथे बर्फही नाही आणि जराही नाही (5.10.1); दुःख, स्मशान आणि मृत्यू स्वतःच यांना योग्यरीत्या जाणणे हीच परम तपश्चर्या आहे (5.11.1); आणि अन्न व प्राण एकमेकांचे दावे दुरुस्त करतात — प्राणाशिवाय अन्न कुजते, अन्नाशिवाय प्राण हालत नाही (5.12.1).</p><p>शेवटची ब्राह्मणे प्राणाच्या उपासना आणि छंद गोळा करतात. प्राणाचे ध्यान आळीपाळीने उक्थ म्हणून केले जाते, विश्वाला उभारणारे स्तोत्र; अर्क म्हणून; सामन् म्हणून; आणि क्षत्र म्हणून, इजेपासून रक्षण करणारी शक्ती (5.13.1–4). चौदावे ब्राह्मण, या अध्यायातील सर्वांत दीर्घ, गायत्रीचे विवेचन करते: पृथ्वी, अंतरिक्ष आणि द्युलोक हे तिचे पहिले आठ-अक्षरी पाद, तीन वेद तिचे दुसरे, प्राण आणि त्याच्या जोड्या तिचे तिसरे, आणि सूर्य तिचे चौथे, &#x27;तुरीय&#x27; पाद, पलीकडे दिसणारे — आणि गायत्री म्हणजे गाणाऱ्याला तारणारा प्राण (गय) देखील असल्याने, ध्यानाचा समारोप संपूर्ण परंपरेने त्यातून घेतलेल्या ऋचेने होतो, तत् सवितुर्वरेण्यम्. अध्यायाचा समारोप सोनेरी पात्राच्या प्रार्थनेने होतो — सोनेरी तबकडीने लपवलेले सत्याचे मुख, स्वतःला उघड करण्याची विनवणी केलेले — तेच मंत्र जे ईशावास्याचाही समारोप करतात (5.15.1).</p></div>
+<ul class="themes lang-en"><li>&#x27;That is full, this is full&#x27; — pūrṇam adaḥ, the śānti of the whole Upaniṣad (5.1.1)</li><li>The three Da&#x27;s: restrain, give, be compassionate — one syllable for gods, men and asuras (5.2.1–3)</li><li>Hṛdaya, the heart, as Brahman: bring, give, know (5.3.1)</li><li>Satya in the beginning, and Satya syllable by syllable (5.4.1, 5.5.1–4)</li><li>Speech as a cow with four teats, and the Vaiśvānara fire that digests food (5.8.1, 5.9.1)</li><li>The path after death: through the sun&#x27;s opening to a world without decay (5.10.1)</li><li>Food and prāṇa correct each other; prāṇa as Uktha, Arka, Sāman and Kṣatra (5.12.1, 5.13.1–4)</li><li>The Gāyatrī&#x27;s four feet, and the golden vessel over the face of Truth (5.14.1–8, 5.15.1)</li></ul><ul class="themes lang-mr"><li>&#x27;ते पूर्ण आहे, हे पूर्ण आहे&#x27; — पूर्णम् अदः, संपूर्ण उपनिषदाचा शांतिपाठ (5.1.1)</li><li>तीन द: आवरा, द्या, दया करा — देव, मनुष्य आणि असुरांसाठी एकच अक्षर (5.2.1–3)</li><li>हृदय, ब्रह्म म्हणून: आणा, द्या, जाणा (5.3.1)</li><li>आरंभी सत्य आणि अक्षरशः सत्य (5.4.1, 5.5.1–4)</li><li>चार स्तन असलेली गाय म्हणून वाणी आणि अन्न पचवणारा वैश्वानर अग्नी (5.8.1, 5.9.1)</li><li>मृत्यूनंतरचा मार्ग: सूर्याच्या छिद्रातून क्षय नसलेल्या लोकाकडे (5.10.1)</li><li>अन्न आणि प्राण एकमेकांना दुरुस्त करतात; उक्थ, अर्क, सामन् आणि क्षत्र म्हणून प्राण (5.12.1, 5.13.1–4)</li><li>गायत्रीचे चार पाद आणि सत्याच्या मुखावरील सोनेरी पात्र (5.14.1–8, 5.15.1)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="360"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">kaṇḍikā</span><span class="bl-mr lang-mr">कण्डिका</span> <input name="k" type="number" min="1" max="360" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Kaṇḍikās</h2>
+<h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 1 — Pūrṇam Adaḥ: Fullness</span><span class="bl-mr lang-mr">ब्राह्मण 1 — पूर्णमदः: पूर्णता</span></h3>
+<a class="verse-link" href="verse-331.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.1.1</span><span class="bl-mr lang-mr">कण्डिका 5.1.1</span></span>
+  <span><span class="deva verse-first">ओं पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 2 — The Three Da&#x27;s: Da Da Da</span><span class="bl-mr lang-mr">ब्राह्मण 2 — तीन 'द': द द द</span></h3>
+<a class="verse-link" href="verse-332.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.2.1</span><span class="bl-mr lang-mr">कण्डिका 5.2.1</span></span>
+  <span><span class="deva verse-first">त्रयाः प्राजापत्याः प्रजापतौ पितरि ब्रह्मचर्यमूषुर्देवा मनुष्या असुरा उषित्वा ब्रह्मचर्यं देवा ऊचुर्ब्रवीतु नो भवानिति तेभ्यो हैतदक्षरमुवाच द इति व्यज्ञासिष्टा३ इति व्यज्ञासिष्मेति होचुर्दाम्यतेति न आत्थेत्योमिति होवाच व्यज्ञासिष्टेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-333.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.2.2</span><span class="bl-mr lang-mr">कण्डिका 5.2.2</span></span>
+  <span><span class="deva verse-first">अथ हैनं मनुष्या ऊचुर्ब्रवीतु नो भवानिति तेभ्यो हैतदेवाक्षरमुवाच द इति व्यज्ञासिष्टा३ इति व्यज्ञासिष्मेति होचुर्दत्तेति न आत्थेत्योमिति होवाच व्यज्ञासिष्टेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-334.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.2.3</span><span class="bl-mr lang-mr">कण्डिका 5.2.3</span></span>
+  <span><span class="deva verse-first">अथ हैनमसुरा ऊचुर्ब्रवीतु नो भवानिति तेभ्यो हैतदेवाक्षरमुवाच द इति व्यज्ञासिष्टा३ इति व्यज्ञासिष्मेति होचुर्दयध्वमिति न आत्थेत्योमिति होवाच व्यज्ञासिष्टेति तदेतदेवैषा दैवी वागनुवदति स्तनयित्नुर्द द द इति दाम्यत दत्त दयध्वमिति तदेतत्त्रयं शिक्षेद्दमं दानं दयामिति॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 3 — The Heart Is Brahman</span><span class="bl-mr lang-mr">ब्राह्मण 3 — हृदय हे ब्रह्म</span></h3>
+<a class="verse-link" href="verse-335.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.3.1</span><span class="bl-mr lang-mr">कण्डिका 5.3.1</span></span>
+  <span><span class="deva verse-first">एष प्रजापतिर्यद्धृदयमेतद्ब्रह्मैतत्सर्वं तदेतत्त्र्यक्षरं हृदयमिति हृ इत्येकमक्षरमभिहरन्त्यस्मै स्वाश्चान्ये च य एवं वेद द इत्येकमक्षरं ददत्यस्मै स्वाश्चान्ये च य एवं वेद यमित्येकमक्षरमेति स्वर्गं लोकं य एवं वेद॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 4 — Satya: Truth as Brahman</span><span class="bl-mr lang-mr">ब्राह्मण 4 — सत्य: ब्रह्मरूप सत्य</span></h3>
+<a class="verse-link" href="verse-336.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.4.1</span><span class="bl-mr lang-mr">कण्डिका 5.4.1</span></span>
+  <span><span class="deva verse-first">तद्वै तदेतदेव तदास सत्यमेव स यो हैतं महद्यक्षं प्रथमजं वेद सत्यं ब्रह्मेति जयतीमांल्लोकाञ्जित इन्न्वसावसद्य एवमेतन्महद्यक्षं प्रथमजं वेद सत्यं ब्रह्मेति सत्यं ह्येव ब्रह्म॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 5 — The Truth of Truth</span><span class="bl-mr lang-mr">ब्राह्मण 5 — सत्याचे सत्य</span></h3>
+<a class="verse-link" href="verse-337.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.5.1</span><span class="bl-mr lang-mr">कण्डिका 5.5.1</span></span>
+  <span><span class="deva verse-first">आप एवेदमग्र आसुस्ता आपः सत्यमसृजन्त सत्यं ब्रह्म ब्रह्म प्रजापतिं प्रजापतिर्देवांस्ते देवाः सत्यमेवोपासते तदेतत्त्र्यक्षरं सत्यमिति स इत्येकमक्षरं तीत्येकमक्षरं यमित्येकमक्षरं प्रथमोत्तमे अक्षरे सत्यं मध्यतोऽनृतं तदेतदनृतमुभयतः सत्येन परिगृहीतं सत्यभूयमेव भवति नैवं विद्वांसमनृतं हिनस्ति॥</span></span>
+</a>
+<a class="verse-link" href="verse-338.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.5.2</span><span class="bl-mr lang-mr">कण्डिका 5.5.2</span></span>
+  <span><span class="deva verse-first">तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन्पुरुषस्तावेतावन्योन्यस्मिन्प्रतिष्ठितौ रश्मिभिरेषोऽस्मिन्प्रतिष्ठितः प्राणैरयममुष्मिन्स यदोत्क्रमिष्यन्भवति शुद्धमेवैतन्मण्डलं पश्यति नैनमेते रश्मयः प्रत्यायन्ति॥</span></span>
+</a>
+<a class="verse-link" href="verse-339.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.5.3</span><span class="bl-mr lang-mr">कण्डिका 5.5.3</span></span>
+  <span><span class="deva verse-first">य एष एतस्मिन्मण्डले पुरुषस्तस्य भूरिति शिर एकं शिर एकमेतदक्षरं भुव इति बाहू द्वौ बाहू द्वे एते अक्षरे स्वरिति प्रतिष्ठा द्वे प्रतिष्ठे द्वे एते अक्षरे तस्योपनिषदहरिति हन्ति पाप्मानं जहाति च य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-340.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.5.4</span><span class="bl-mr lang-mr">कण्डिका 5.5.4</span></span>
+  <span><span class="deva verse-first">योऽयं दक्षिणेऽक्षन्पुरुषस्तस्य भूरिति शिर एकं शिर एकमेतदक्षरं भुव इति बाहू द्वौ बाहू द्वे एते अक्षरे स्वरिति प्रतिष्ठा द्वे प्रतिष्ठे द्वे एते अक्षरे तस्योपनिषदहमिति हन्ति पाप्मानं जहाति च य एवं वेद॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 6 — The Mind Is Brahman</span><span class="bl-mr lang-mr">ब्राह्मण 6 — मन हे ब्रह्म</span></h3>
+<a class="verse-link" href="verse-341.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.6.1</span><span class="bl-mr lang-mr">कण्डिका 5.6.1</span></span>
+  <span><span class="deva verse-first">मनोमयोऽयं पुरुषो भाः सत्यस्तस्मिन्नन्तर्हृदये यथा व्रीहिर्वा यवो वा स एष सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति यदिदं किं च॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 7 — Lightning Is Brahman</span><span class="bl-mr lang-mr">ब्राह्मण 7 — विद्युत हे ब्रह्म</span></h3>
+<a class="verse-link" href="verse-342.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.7.1</span><span class="bl-mr lang-mr">कण्डिका 5.7.1</span></span>
+  <span><span class="deva verse-first">विद्युद्ब्रह्मेत्याहुर्विदानाद्विद्युद्विद्यत्येनं पाप्मनो य एवं वेद विद्युद्ब्रह्मेति विद्युद्ध्येव ब्रह्म॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 8 — Speech as a Cow</span><span class="bl-mr lang-mr">ब्राह्मण 8 — वाणी धेनूप्रमाणे</span></h3>
+<a class="verse-link" href="verse-343.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.8.1</span><span class="bl-mr lang-mr">कण्डिका 5.8.1</span></span>
+  <span><span class="deva verse-first">वाचं धेनुमुपासीत तस्याश्चत्वारः स्तनाः स्वाहाकारो वषट्कारो हन्तकारः स्वधाकारस्तस्यै द्वौ स्तनौ देवा उपजीवन्ति स्वाहाकारं च वषट्कारं च हन्तकारं मनुष्याः स्वधाकारं पितरस्तस्याः प्राण ऋषभो मनो वत्सः॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 9 — The Vaiśvānara Fire Within</span><span class="bl-mr lang-mr">ब्राह्मण 9 — अंतरीचा वैश्वानर अग्नी</span></h3>
+<a class="verse-link" href="verse-344.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.9.1</span><span class="bl-mr lang-mr">कण्डिका 5.9.1</span></span>
+  <span><span class="deva verse-first">अयमग्निर्वैश्वानरो योऽयमन्तः पुरुषे येनेदमन्नं पच्यते यदिदमद्यते तस्यैष घोषो भवति यमेतत्कर्णावपिधाय शृणोति स यदोत्क्रमिष्यन्भवति नैनं घोषं शृणोति॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 10 — The Path after Death</span><span class="bl-mr lang-mr">ब्राह्मण 10 — मृत्यूनंतरचा मार्ग</span></h3>
+<a class="verse-link" href="verse-345.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.10.1</span><span class="bl-mr lang-mr">कण्डिका 5.10.1</span></span>
+  <span><span class="deva verse-first">यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति तस्मै स तत्र विजिहीते यथा रथचक्रस्य खं तेन स ऊर्ध्व आक्रमते स आदित्यमागच्छति तस्मै स तत्र विजिहीते यथा लम्बरस्य खं तेन स ऊर्ध्व आक्रमते स चन्द्रमसमागच्छति तस्मै स तत्र विजिहीते यथा दुन्दुभेः खं तेन स ऊर्ध्व आक्रमते स लोकमागच्छत्यशोकमहिमं तस्मिन्वसति शाश्वतीः समाः॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 11 — The Supreme Austerity</span><span class="bl-mr lang-mr">ब्राह्मण 11 — परम तप</span></h3>
+<a class="verse-link" href="verse-346.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.11.1</span><span class="bl-mr lang-mr">कण्डिका 5.11.1</span></span>
+  <span><span class="deva verse-first">एतद्वै परमं तपो यद्व्याहितस्तप्यते परमं हैव लोकं जयति य एवं वेदैतद्वै परमं तपो यं प्रेतमरण्यं हरन्ति परमं हैव लोकं जयति य एवं वेदैतद्वै परमं तपो यं प्रेतमग्नावभ्यादधति परमं हैव लोकं जयति य एवं वेद॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 12 — Food and the Vital Force</span><span class="bl-mr lang-mr">ब्राह्मण 12 — अन्न आणि प्राणशक्ती</span></h3>
+<a class="verse-link" href="verse-347.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.12.1</span><span class="bl-mr lang-mr">कण्डिका 5.12.1</span></span>
+  <span><span class="deva verse-first">अन्नं ब्रह्मेत्येक आहुस्तन्न तथा पूयति वा अन्नमृते प्राणात्प्राणो ब्रह्मेत्येक आहुस्तन्न तथा शुष्यति वै प्राण ऋतेऽन्नादेते ह त्वेव देवते एकधाभूयं भूत्वा परमतां गच्छतः</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 13 — Prāṇa as Uktha, Yajus, Sāman and Kṣatra</span><span class="bl-mr lang-mr">ब्राह्मण 13 — उक्थ, यजुः, साम आणि क्षत्र रूप प्राण</span></h3>
+<a class="verse-link" href="verse-348.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.13.1</span><span class="bl-mr lang-mr">कण्डिका 5.13.1</span></span>
+  <span><span class="deva verse-first">उक्थं प्राणो वा उक्थं प्राणो हीदं सर्वमुत्थापयत्युद्धास्मादुक्थविद्वीरस्तिष्ठत्युक्थस्य सायुज्यं सलोकतां जयति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-349.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.13.2</span><span class="bl-mr lang-mr">कण्डिका 5.13.2</span></span>
+  <span><span class="deva verse-first">यजुः प्राणो वै यजुः प्राणे हीमानि सर्वाणि भूतानि युज्यन्ते युज्यन्ते हास्मै सर्वाणि भूतानि श्रैष्ठ्याय यजुषः सायुज्यं सलोकतां जयति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-350.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.13.3</span><span class="bl-mr lang-mr">कण्डिका 5.13.3</span></span>
+  <span><span class="deva verse-first">साम प्राणो वै साम प्राणे हीमानि सर्वाणि भूतानि सम्यञ्चि सम्यञ्चि हास्मै सर्वाणि भूतानि श्रैष्ठ्याय कल्पन्ते साम्नः सायुज्यं सलोकतां जयति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-351.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.13.4</span><span class="bl-mr lang-mr">कण्डिका 5.13.4</span></span>
+  <span><span class="deva verse-first">क्षत्त्रं प्राणो वै क्षत्त्रं प्राणो हि वै क्षत्त्रं त्रायते हैनं प्राणः क्षणितोः प्र क्षत्त्रमत्रमाप्नोति क्षत्त्रस्य सायुज्यं सलोकतां जयति य एवं वेद॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 14 — The Gāyatrī</span><span class="bl-mr lang-mr">ब्राह्मण 14 — गायत्री</span></h3>
+<a class="verse-link" href="verse-352.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.1</span><span class="bl-mr lang-mr">कण्डिका 5.14.1</span></span>
+  <span><span class="deva verse-first">भूमिरन्तरिक्षं द्यौरित्यष्टावक्षराण्यष्टाक्षरं ह वा एकं गायत्र्यै पदमेतदु हैवास्या एतत्स यावदेषु त्रिषु लोकेषु तावद्ध जयति योऽस्या एतदेवं पदं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-353.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.2</span><span class="bl-mr lang-mr">कण्डिका 5.14.2</span></span>
+  <span><span class="deva verse-first">ऋचो यजूंषि सामानीत्यष्टावक्षराण्यष्टाक्षरं ह वा एकं गायत्र्यै पदमेतदु हैवास्या एतत्स यावतीयं त्रयी विद्या तावद्ध जयति योऽस्या एतदेवं पदं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-354.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.3</span><span class="bl-mr lang-mr">कण्डिका 5.14.3</span></span>
+  <span><span class="deva verse-first">प्राणोऽपानो व्यान इत्यष्टावक्षराण्यष्टाक्षरं ह वा एकं गायत्र्यै पदमेतदु हैवास्या एतत्स यावदिदं प्राणि तावद्ध जयति योऽस्या एतदेवं पदं वेदाथास्या एतदेव तुरीयं दर्शतं पदं परोरजा य एष तपति यद्वै चतुर्थं तत्तुरीयं दर्शतं पदमिति ददृश इव ह्येष परोरजा इति सर्वमु ह्येवैष रज उपर्युपरि तपत्येवं हैव श्रिया यशसा तपति योऽस्या एतदेवं पदं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-355.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.4</span><span class="bl-mr lang-mr">कण्डिका 5.14.4</span></span>
+  <span><span class="deva verse-first">सैषा गायत्र्येतस्मिंस्तुरीये दर्शते पदे परोरजसि प्रतिष्ठिता तद्वै तत्सत्ये प्रतिष्ठितं चक्षुर्वै सत्यं चक्षुर्हि वै सत्यं तस्माद्यदिदानीं द्वौ विवदमानावेयातामहमदर्शमहमश्रौषमिति य एवं ब्रूयादहमदर्शमिति तस्मा एव श्रद्दध्याम तद्वै तत्सत्यं बले प्रतिष्ठितं प्राणो वै बलं तत्प्राणे प्रतिष्ठितं</span></span>
+</a>
+<a class="verse-link" href="verse-356.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.5</span><span class="bl-mr lang-mr">कण्डिका 5.14.5</span></span>
+  <span><span class="deva verse-first">तां हैतामेके सावित्रीमनुष्ठुभमन्वाहुर्वागनुष्टुबेतद्वाचमनुब्रूम इति न तथा कुर्याद्गायत्रीमेव सावित्रीमनुब्रूयाद्यदि ह वा अप्येवंविद्बह्विव प्रतिगृह्णाति न हैव तद्गायत्र्या एकञ्चन पदं प्रति॥</span></span>
+</a>
+<a class="verse-link" href="verse-357.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.6</span><span class="bl-mr lang-mr">कण्डिका 5.14.6</span></span>
+  <span><span class="deva verse-first">स य इमांस्त्रींल्लोकान्पूर्णान्प्रतिगृह्णीयात्सोऽस्या एतत्प्रथमं पदमाप्नुयादथ यावतीयं त्रयी विद्या यस्तावत्प्रतिगृह्णीयात्सोऽस्या एतद्द्वितीयं पदमाप्नुयादथ यावदिदं प्राणि यस्तावत्प्रतिगृह्णीयात्सोऽस्या एतत्तृतीयं पदमाप्नुयादथास्या एतदेव तुरीयं दर्शतं पदं परोरजा य एष तपति नैव केनचनाप्यं कुत उ एतावत्प्रतिगृह्णीयात्॥</span></span>
+</a>
+<a class="verse-link" href="verse-358.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.7</span><span class="bl-mr lang-mr">कण्डिका 5.14.7</span></span>
+  <span><span class="deva verse-first">तस्या उपस्थानं गायत्र्यस्येकपदी द्विपदी त्रिपदी चतुष्पद्यपदसि न हि पद्यसे। नमस्ते तुरीयाय दर्शताय पदाय परोरजसेऽसावदो मा प्रापदिति यं द्विष्यादसावस्मै कामो मा समृद्धीति वा न हैवास्मै स कामः समृध्यते यस्मा एवमुपतिष्ठतेऽहमदः प्रापमिति वा॥</span></span>
+</a>
+<a class="verse-link" href="verse-359.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.14.8</span><span class="bl-mr lang-mr">कण्डिका 5.14.8</span></span>
+  <span><span class="deva verse-first">एतद्ध वै तज्जनको वैदेहो बुडिलमाश्वतराश्विमुवाच यन्नु हो तद्गायत्रीविदब्रूथा अथ कथं हस्तीभूतो वहसीति मुखं ह्यस्याः सम्राण्न विदाञ्चकारेति होवाच तस्या अग्निरेव मुखं यदि ह वा अपि बह्विवाग्नावभ्यादधति सर्वमेव तत्सन्दहत्येवं हैवैवंविद्यद्यपि बह्विव पापं कुरुते सर्वमेव तत्सम्प्साय शुद्धः पूतोऽजरोऽमृतः सम्भवति॥</span></span>
+</a><h3 class="brahmana-head"><span class="bl-en lang-en">Brāhmaṇa 15 — The Golden Vessel: Prayer to the Sun</span><span class="bl-mr lang-mr">ब्राह्मण 15 — सुवर्णपात्र: सूर्याला प्रार्थना</span></h3>
+<a class="verse-link" href="verse-360.html">
+  <span class="verse-num"><span class="bl-en lang-en">Kaṇḍikā 5.15.1</span><span class="bl-mr lang-mr">कण्डिका 5.15.1</span></span>
+  <span><span class="deva verse-first">हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम्।</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-04/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 4 — The Light of Man: The Three States, and Maitreyī Again</div></a><a class="next" href="../adhyaya-06/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 6 — The Five Fires, the Rites of Birth, and the Final Lineage</div></a></div>
+
+<div class="jayjay end deva">॥ असतो मा सद्गमय ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bṛhadāraṇyaka Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">बृहदारण्यक उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brihadaranyaka-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
