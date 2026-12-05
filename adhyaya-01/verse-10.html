@@ -127,6 +127,14 @@ body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 /*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
 body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
 </style>
 </head>
 <body data-lang="both">
@@ -146,7 +154,8 @@ body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-m
 </div>
 <h1><span class="bl-en lang-en">Kaṇḍikā 1.3.1</span><span class="bl-mr lang-mr">कण्डिका 1.3.1</span></h1>
 <p class="meta"><span class="bl-en lang-en">Brāhmaṇa 3 · Adhyāya 1 — The Horse, Death, and the Birth of the World: &#x27;I Am Brahman&#x27; · प्रथमोऽध्यायः · Kaṇḍikā 10 of 435</span><span class="bl-mr lang-mr">ब्राह्मण 3 · अध्याय 1 — अश्व, मृत्यू आणि जगाचा जन्म: &#x27;मी ब्रह्म आहे&#x27; · प्रथमोऽध्यायः · कण्डिका 10 / 435</span></p>
-<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — 1 sentence (counted from the received text)</span><span class="bl-mr lang-mr">रूप · गद्य — 1 वाक्ये (प्राप्त पाठावरून मोजलेले)</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — 1 sentence (counted from the received text)</span><span class="bl-mr lang-mr">रूप · गद्य — 1 वाक्य (प्राप्त पाठावरून मोजलेले)</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">देवाः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">the devas</span></span></div>
 
 <div class="verse-block">
   <div class="deva verse-deva">द्वया ह प्राजापत्या देवाश्चासुराश्च ततः कानीयसा एव देवा ज्यायसा असुरास्त एषु लोकेष्वस्पर्धन्त ते ह देवा ऊचुर्हन्तासुरान्यज्ञ उद्गीथेनात्ययामेति॥</div>
